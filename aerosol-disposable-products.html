@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aerosol & Disposable Products | Rossari Professional</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome 6 CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                red: "#C8102E",
+                darkred: "#9B0B21",
+                navy: "#0B1B3D",
+                darknavy: "#060E21",
+                airoseal: "#6B21A8", // Purple theme from Airoseal logo
+                greenworld: "#15803D", // Green theme from Green World logo
+                concord: "#B91C1C", // Red theme from CONCORD logo
+              },
+            },
+            fontFamily: {
+              sans: ["Plus Jakarta Sans", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .page-pattern {
+        background-color: #0b1b3d;
+        background-image:
+          radial-gradient(#c8102e 0.75px, transparent 0.75px),
+          radial-gradient(#c8102e 0.75px, #0b1b3d 0.75px);
+        background-size: 28px 28px;
+        background-position:
+          0 0,
+          14px 14px;
+      }
+      .filter-btn.active {
+        background-color: #c8102e;
+        color: #ffffff;
+        border-color: #c8102e;
+      }
+    </style>
+  </head>
+  <body
+    class="font-sans text-gray-800 bg-slate-50 flex flex-col min-h-screen antialiased selection:bg-brand-red selection:text-white"
+  >
+    <!-- 3. PAGE HEADER & BREADCRUMB -->
+    <section
+      class="page-pattern text-white py-14 sm:py-20 relative overflow-hidden"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <!-- Breadcrumb -->
+        <nav
+          class="flex items-center space-x-2 text-xs text-gray-300 mb-6 font-medium"
+        >
+          <a href="/" class="hover:text-white transition-colors">Home</a>
+          <i class="fa-solid fa-chevron-right text-[9px] text-gray-500"></i>
+          <a href="/products" class="hover:text-white transition-colors"
+            >Product Segments</a
+          >
+          <i class="fa-solid fa-chevron-right text-[9px] text-gray-500"></i>
+          <a
+            href="https://rossariprofessional.com/aerosol-disposable-products/"
+            class="hover:text-white transition-colors"
+            >Aerosol & Disposable Products</a
+          >
+        </nav>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-8 space-y-4">
+            <span
+              class="bg-brand-red text-white font-extrabold text-[11px] px-3.5 py-1 rounded-full uppercase tracking-widest"
+            >
+              Category Showcase
+            </span>
+            <h1
+              class="text-3xl sm:text-5xl font-black tracking-tight leading-tight"
+            >
+              Aerosol & Disposable Products
+            </h1>
+            <p
+              class="text-gray-300 text-sm sm:text-base max-w-3xl leading-relaxed font-normal"
+            >
+              Elevate facility ambience and hygiene with Rossari Professional’s
+              aerosol air fragrance series, eco-friendly 100% recycled B2B
+              tissues, and luxury virgin plantation fiber tissue products for
+              retail & institutional settings.
+            </p>
+          </div>
+
+          <!-- Stats pill -->
+          <div
+            style="display: none"
+            class="lg:col-span-4 flex justify-start lg:justify-end"
+          >
+            <div
+              class="bg-white/10 backdrop-blur-md border border-white/20 p-5 rounded-2xl text-center space-y-3 w-full sm:w-auto"
+            >
+              <div class="text-3xl font-black text-red-300">
+                3 Flagship Lines
+              </div>
+              <div class="text-xs text-gray-200 font-medium">
+                Air Fragrances, B2B & Retail Paper Disposables
+              </div>
+              <div
+                class="pt-2 border-t border-white/10 flex justify-center gap-4 text-xs text-emerald-400 font-bold"
+              >
+                <span
+                  ><i class="fa-solid fa-leaf mr-1"></i> 100% Recycled
+                  Grades</span
+                >
+                <span
+                  ><i class="fa-solid fa-wind mr-1"></i> Metered Air Care</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PRODUCT SERIES BRAND GRID -->
+    <section class="py-16 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Series Cards Grid (Matching the exact 3 cards in screenshot) -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="seriesGrid">
+          <!-- 1. Airoseal (Air Freshener Series) -->
+          <div
+            class="series-card air-care bg-white rounded-3xl border border-gray-200 shadow-md hover:shadow-2xl hover:border-purple-600/50 transition-all p-8 flex flex-col justify-between group"
+          >
+            <div>
+              <!-- Brand Logo Badge Matching Screenshot -->
+              <div
+                class="w-full h-32 border border-purple-100 rounded-2xl flex flex-col items-center justify-center shadow-inner mb-6 group-hover:scale-105 transition-transform"
+              >
+                <img
+                  src="https://rossariprofessional.com/wp-content/uploads/2026/07/Screenshot-2026-07-27-at-10.18.26-AM.png"
+                  alt="Airoseal Logo"
+                  style="max-width: 100%; height: 100%; object-fit: contain"
+                />
+              </div>
+
+              <div class="flex items-center justify-between mb-2">
+                <span
+                  class="text-xs font-extrabold text-purple-800 uppercase tracking-wider"
+                  >Aerosol Air Care</span
+                >
+                <span
+                  class="text-[10px] bg-purple-50 text-purple-800 font-bold px-2 py-0.5 rounded"
+                  >Commercial Metered</span
+                >
+              </div>
+              <h3 class="text-xl font-extrabold text-gray-900 mb-2">
+                Airoseal Air Freshener Series
+              </h3>
+              <p class="text-gray-600 text-xs leading-relaxed mb-4">
+                Commercial-grade metered aerosol air freshener refills
+                engineered for automatic dispensers in hotels, washrooms,
+                corporate lobbies, and lounges.
+              </p>
+
+              <!-- Fragrances List -->
+              <div
+                class="bg-purple-50/50 rounded-xl p-3 border border-purple-100 mb-6 space-y-1.5 text-xs text-gray-700"
+              >
+                <div
+                  class="font-bold text-purple-900 text-[11px] uppercase tracking-wider mb-1"
+                >
+                  <i class="fa-solid fa-wind mr-1"></i> Popular Fragrance
+                  Variants:
+                </div>
+                <div class="grid grid-cols-2 gap-1 text-[11px] text-gray-600">
+                  <span>• Cool Water</span>
+                  <span>• Coffee & Chocolate</span>
+                  <span>• Mischief</span>
+                  <span>• Vibrant Citral</span>
+                  <span>• Impression</span>
+                  <span>• Lemon Harmony</span>
+                </div>
+              </div>
+            </div>
+            <a
+              href="https://rossariprofessional.com/airoseal-aerosol-disposable-products/"
+              class="w-full text-center bg-slate-900 hover:bg-purple-800 text-white text-xs font-bold py-3.5 rounded-xl transition-colors"
+            >
+              Explore Airoseal Series
+            </a>
+          </div>
+
+          <!-- 2. Green World (Tissue paper series - B2B) -->
+          <div
+            class="series-card b2b-tissue bg-white rounded-3xl border border-gray-200 shadow-md hover:shadow-2xl hover:border-emerald-600/50 transition-all p-8 flex flex-col justify-between group"
+          >
+            <div>
+              <!-- Brand Logo Badge Matching Screenshot -->
+              <div
+                class="w-full h-32 border border-emerald-100 rounded-2xl flex flex-col items-center justify-center shadow-inner mb-6 group-hover:scale-105 transition-transform"
+              >
+                <img
+                  src="https://rossariprofessional.com/wp-content/uploads/2026/07/Screenshot-2026-07-27-at-10.18.17-AM-e1785156027131.png"
+                  alt="Green World Logo"
+                  style="
+                    max-width: 100%;
+                    height: 100%;
+                    object-fit: contain;
+                    padding: 10px 0;
+                  "
+                />
+              </div>
+
+              <div class="flex items-center justify-between mb-2">
+                <span
+                  class="text-xs font-extrabold text-emerald-700 uppercase tracking-wider"
+                  >B2B Institutional</span
+                >
+                <span
+                  class="text-[10px] bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded"
+                  >100% Eco Recycled</span
+                >
+              </div>
+              <h3 class="text-xl font-extrabold text-gray-900 mb-2">
+                Green World B2B Tissues
+              </h3>
+              <p class="text-gray-600 text-xs leading-relaxed mb-4">
+                Sustainable, high-capacity tissue solutions crafted from 100%
+                recycled paper or FSC bamboo/wood from earmarked regenerative
+                forests with zero deforestation impact.
+              </p>
+
+              <!-- Product Specs -->
+              <div
+                class="bg-emerald-50/50 rounded-xl p-3 border border-emerald-100 mb-6 space-y-1 text-xs text-gray-700"
+              >
+                <div
+                  class="font-bold text-emerald-900 text-[11px] uppercase tracking-wider mb-1"
+                >
+                  <i class="fa-solid fa-box-archive mr-1"></i> B2B Offerings &
+                  Formats:
+                </div>
+                <ul class="space-y-1 text-[11px] text-gray-600">
+                  <li class="flex items-center gap-1.5">
+                    <i class="fa-solid fa-check text-emerald-600"></i> Bathroom
+                    Toilet Rolls (100 - 460 Pulls)
+                  </li>
+                  <li class="flex items-center gap-1.5">
+                    <i class="fa-solid fa-check text-emerald-600"></i> Jumbo
+                    Roll Tissue JRT (150m - 300m)
+                  </li>
+                  <li class="flex items-center gap-1.5">
+                    <i class="fa-solid fa-check text-emerald-600"></i> M-Fold /
+                    C-Fold Towels & HRT Utility Rolls
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <a
+              href="https://rossariprofessional.com/green-world/"
+              class="w-full text-center bg-slate-900 hover:bg-emerald-700 text-white text-xs font-bold py-3.5 rounded-xl transition-colors"
+            >
+              Explore Green World B2B
+            </a>
+          </div>
+
+          <!-- 3. CONCORD (Tissue paper series - Retail) -->
+          <div
+            class="series-card retail-tissue bg-white rounded-3xl border border-gray-200 shadow-md hover:shadow-2xl hover:border-red-600/50 transition-all p-8 flex flex-col justify-between group"
+          >
+            <div>
+              <!-- Brand Logo Badge Matching Screenshot -->
+              <div
+                class="w-full h-32 border border-red-100 rounded-2xl flex flex-col items-center justify-center shadow-inner mb-6 group-hover:scale-105 transition-transform"
+              >
+                <img
+                  src="https://rossariprofessional.com/wp-content/uploads/2026/07/Screenshot-2024-11-30-at-2.15.28-PM.webp"
+                  alt="CONCORD Logo"
+                  style="max-width: 100%; height: 100%; object-fit: contain"
+                />
+              </div>
+
+              <div class="flex items-center justify-between mb-2">
+                <span
+                  class="text-xs font-extrabold text-brand-red uppercase tracking-wider"
+                  >Retail & Consumer</span
+                >
+                <span
+                  class="text-[10px] bg-red-50 text-brand-red font-bold px-2 py-0.5 rounded"
+                  >100% Virgin Fibre</span
+                >
+              </div>
+              <h3 class="text-xl font-extrabold text-gray-900 mb-2">
+                CONCORD Premium Tissues
+              </h3>
+              <p class="text-gray-600 text-xs leading-relaxed mb-4">
+                Ultra-soft consumer and hospitality facial tissues made from
+                100% virgin regenerative plantation fiber containing zero harsh
+                chemicals, inks, or dyes.
+              </p>
+
+              <!-- Product Specs -->
+              <div
+                class="bg-red-50/50 rounded-xl p-3 border border-red-100 mb-6 space-y-1 text-xs text-gray-700"
+              >
+                <div
+                  class="font-bold text-brand-red text-[11px] uppercase tracking-wider mb-1"
+                >
+                  <i class="fa-solid fa-gem mr-1"></i> Retail Formats & Packs:
+                </div>
+                <ul class="space-y-1 text-[11px] text-gray-600">
+                  <li class="flex items-center gap-1.5">
+                    <i class="fa-solid fa-check text-brand-red"></i> Facial
+                    Tissue 2-Ply (80 Pulls, 4-in-1 Box)
+                  </li>
+                  <li class="flex items-center gap-1.5">
+                    <i class="fa-solid fa-check text-brand-red"></i> CONCORD
+                    Soft Face Napkins (100 Sheets)
+                  </li>
+                  <li class="flex items-center gap-1.5">
+                    <i class="fa-solid fa-check text-brand-red"></i> Concord
+                    White 2-Ply Toilet Paper Rolls
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <a
+              href="https://rossariprofessional.com/concord/"
+              class="w-full text-center bg-slate-900 hover:bg-brand-red text-white text-xs font-bold py-3.5 rounded-xl transition-colors"
+            >
+              Explore CONCORD Series
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
