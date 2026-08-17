@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discover Our Services | SUCCESS LAB | Rossari Professional</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome 6 CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                red: "#C8102E",
+                darkred: "#9B0B21",
+                navy: "#0B1B3D",
+                darknavy: "#060E21",
+                labpink: "#D946EF", // Success Lab Magenta
+                labpurple: "#8B5CF6",
+              },
+            },
+            fontFamily: {
+              sans: ["Plus Jakarta Sans", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .page-pattern {
+        background-color: #0b1b3d;
+        background-image:
+          radial-gradient(#c8102e 0.75px, transparent 0.75px),
+          radial-gradient(#c8102e 0.75px, #0b1b3d 0.75px);
+        background-size: 28px 28px;
+        background-position:
+          0 0,
+          14px 14px;
+      }
+      /* Mega Menu Hover Rules */
+      .mega-menu-container:hover .mega-menu-dropdown {
+        display: block;
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+  <body
+    class="font-sans text-gray-800 bg-slate-50 flex flex-col min-h-screen antialiased selection:bg-brand-red selection:text-white"
+  >
+    <!-- 1. TOP ANNOUNCEMENT BAR -->
+    <div
+      class="bg-brand-darknavy text-gray-300 text-xs py-2.5 px-4 border-b border-slate-800"
+    >
+      <div
+        class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-3"
+      >
+        <div class="flex items-center space-x-6">
+          <a
+            href="tel:+912261233800"
+            class="hover:text-white transition-colors flex items-center gap-2"
+          >
+            <i class="fa-solid fa-phone text-brand-red"></i> +91-22-6123 3800
+          </a>
+          <a
+            href="mailto:info@rossari.com"
+            class="hover:text-white transition-colors flex items-center gap-2 hidden sm:flex"
+          >
+            <i class="fa-solid fa-envelope text-brand-red"></i> info@rossari.com
+          </a>
+        </div>
+        <div class="flex items-center space-x-4 text-xs">
+          <span class="text-gray-400 hidden sm:inline"
+            ><i class="fa-solid fa-location-dot text-brand-red mr-1"></i>
+            Vikhroli (W), Mumbai</span
+          >
+          <span class="text-gray-700">|</span>
+          <div class="flex space-x-3 text-sm">
+            <a href="#" class="hover:text-brand-red transition-colors"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="#" class="hover:text-brand-red transition-colors"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+            <a href="#" class="hover:text-brand-red transition-colors"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. NAVIGATION HEADER WITH MEGA MENU -->
+    <header
+      class="bg-white sticky top-0 z-50 shadow-md border-b border-gray-100"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <!-- Logo -->
+          <a href="#" class="flex items-center gap-3 group">
+            <div
+              class="bg-brand-red text-white p-2.5 rounded-xl font-extrabold shadow-md group-hover:bg-brand-darkred transition-colors"
+            >
+              <i class="fa-solid fa-atom text-xl"></i>
+            </div>
+            <div>
+              <span
+                class="text-2xl font-black tracking-tight text-brand-red block leading-none"
+                >ROSSARI</span
+              >
+              <div class="flex items-center gap-1 mt-0.5">
+                <span
+                  class="text-[10px] font-bold tracking-widest text-brand-navy uppercase"
+                  >PROFESSIONAL</span
+                >
+              </div>
+            </div>
+          </a>
+
+          <!-- Desktop Navigation Bar -->
+          <nav
+            class="hidden lg:flex items-center space-x-7 text-xs font-bold tracking-wider uppercase text-gray-700"
+          >
+            <a href="#" class="hover:text-brand-red transition-colors">HOME</a>
+
+            <div class="relative group cursor-pointer py-2">
+              <span
+                class="hover:text-brand-red transition-colors flex items-center gap-1"
+              >
+                KNOW ROSSARI PROFESSIONAL
+                <i
+                  class="fa-solid fa-chevron-down text-[10px] text-gray-400"
+                ></i>
+              </span>
+            </div>
+
+            <!-- MEGA MENU TRIGGER FOR PRODUCT SEGMENTS -->
+            <div class="mega-menu-container relative py-6">
+              <a
+                href="#"
+                class="hover:text-brand-red transition-colors flex items-center gap-1 text-gray-900 font-extrabold border-b-2 border-transparent hover:border-brand-red pb-1"
+              >
+                PRODUCT SEGMENTS
+                <i
+                  class="fa-solid fa-chevron-up text-[10px] text-brand-red"
+                ></i>
+              </a>
+
+              <!-- RECREATED MEGA MENU DROPDOWN (MATCHING SCREENSHOT 2) -->
+              <div
+                class="mega-menu-dropdown hidden absolute top-full left-1/2 -translate-x-1/2 w-[920px] bg-white rounded-3xl shadow-2xl border border-gray-100 p-8 z-50 transition-all duration-200"
+              >
+                <div class="grid grid-cols-3 gap-y-8 gap-x-10 text-left">
+                  <!-- Segment 1 -->
+                  <a
+                    href="#"
+                    class="group/item flex items-start gap-3 p-2 rounded-xl hover:bg-slate-50 transition-colors"
+                  >
+                    <div
+                      class="w-5 h-5 mt-1.5 shrink-0 group-hover/item:scale-125 transition-transform"
+                    >
+                      <i
+                        class="fa-solid fa-spray-can-sparkles text-brand-red"
+                      ></i>
+                    </div>
+                    <div>
+                      <h4
+                        class="text-sm font-extrabold text-gray-900 group-hover/item:text-brand-red transition-colors leading-snug"
+                      >
+                        Cleaning And Hygiene Solutions
+                      </h4>
+                      <p class="text-[11px] text-gray-400 font-normal mt-0.5">
+                        HK, Kitchen, Laundry & Restroom
+                      </p>
+                    </div>
+                  </a>
+
+                  <!-- Segment 2 -->
+                  <a
+                    href="#"
+                    class="group/item flex items-start gap-3 p-2 rounded-xl hover:bg-slate-50 transition-colors"
+                  >
+                    <div
+                      class="w-2.5 h-2.5 rounded-full bg-brand-navy mt-1.5 shrink-0 group-hover/item:scale-125 transition-transform"
+                    ></div>
+                    <div>
+                      <h4
+                        class="text-sm font-extrabold text-gray-900 group-hover/item:text-brand-red transition-colors leading-snug"
+                      >
+                        Specialty Chemicals
+                      </h4>
+                      <p class="text-[11px] text-gray-400 font-normal mt-0.5">
+                        Industrial polymers & active enzymes
+                      </p>
+                    </div>
+                  </a>
+
+                  <!-- Segment 3 -->
+                  <a
+                    href="#"
+                    class="group/item flex items-start gap-3 p-2 rounded-xl hover:bg-slate-50 transition-colors"
+                  >
+                    <div
+                      class="w-2.5 h-2.5 rounded-full bg-brand-red mt-1.5 shrink-0 group-hover/item:scale-125 transition-transform"
+                    ></div>
+                    <div>
+                      <h4
+                        class="text-sm font-extrabold text-gray-900 group-hover/item:text-brand-red transition-colors leading-snug"
+                      >
+                        Aerosol, Disposable Products
+                      </h4>
+                      <p class="text-[11px] text-gray-400 font-normal mt-0.5">
+                        Air fresheners, B2B & retail tissues
+                      </p>
+                    </div>
+                  </a>
+
+                  <!-- Segment 4 -->
+                  <a
+                    href="#"
+                    class="group/item flex items-start gap-3 p-2 rounded-xl hover:bg-slate-50 transition-colors"
+                  >
+                    <div
+                      class="w-2.5 h-2.5 rounded-full bg-brand-navy mt-1.5 shrink-0 group-hover/item:scale-125 transition-transform"
+                    ></div>
+                    <div>
+                      <h4
+                        class="text-sm font-extrabold text-gray-900 group-hover/item:text-brand-red transition-colors leading-snug"
+                      >
+                        Mops, Tools & Equipment
+                      </h4>
+                      <p class="text-[11px] text-gray-400 font-normal mt-0.5">
+                        Janitorial carts, scrubbers & squeegees
+                      </p>
+                    </div>
+                  </a>
+
+                  <!-- Segment 5 -->
+                  <a
+                    href="#"
+                    class="group/item flex items-start gap-3 p-2 rounded-xl hover:bg-slate-50 transition-colors"
+                  >
+                    <div
+                      class="w-2.5 h-2.5 rounded-full bg-brand-red mt-1.5 shrink-0 group-hover/item:scale-125 transition-transform"
+                    ></div>
+                    <div>
+                      <h4
+                        class="text-sm font-extrabold text-gray-900 group-hover/item:text-brand-red transition-colors leading-snug"
+                      >
+                        Freshness, Hygiene, And Packaging
+                      </h4>
+                      <p class="text-[11px] text-gray-400 font-normal mt-0.5">
+                        Aroma systems & protective packaging
+                      </p>
+                    </div>
+                  </a>
+
+                  <!-- Segment 6 -->
+                  <a
+                    href="#"
+                    class="group/item flex items-start gap-3 p-2 rounded-xl hover:bg-slate-50 transition-colors"
+                  >
+                    <div
+                      class="w-2.5 h-2.5 rounded-full bg-brand-navy mt-1.5 shrink-0 group-hover/item:scale-125 transition-transform"
+                    ></div>
+                    <div>
+                      <h4
+                        class="text-sm font-extrabold text-gray-900 group-hover/item:text-brand-red transition-colors leading-snug"
+                      >
+                        Clinical And Surgical Disinfection
+                      </h4>
+                      <p class="text-[11px] text-gray-400 font-normal mt-0.5">
+                        Optus & Dr. Nanoxa medical hygiene
+                      </p>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Active SERVICES page link -->
+            <a href="#" class="text-brand-red border-b-2 border-brand-red pb-1"
+              >SERVICES</a
+            >
+            <a href="#" class="hover:text-brand-red transition-colors"
+              >PRIVATE LABEL EXPERTISE</a
+            >
+            <a href="#" class="hover:text-brand-red transition-colors"
+              >CAREERS</a
+            >
+            <a href="#contact" class="hover:text-brand-red transition-colors"
+              >CONTACT US</a
+            >
+          </nav>
+
+          <!-- Action Button -->
+          <div class="flex items-center space-x-3">
+            <a
+              href="#contact"
+              class="hidden sm:inline-flex items-center gap-2 bg-brand-red hover:bg-brand-darkred text-white text-xs font-bold px-5 py-2.5 rounded-full shadow-md transition-all"
+            >
+              <span>Book Audit</span>
+              <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 3. PAGE HERO -->
+    <section
+      class="page-pattern text-white py-16 sm:py-20 relative overflow-hidden"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center"
+      >
+        <!-- Breadcrumb -->
+        <nav
+          class="flex justify-center items-center space-x-2 text-xs text-gray-300 mb-4 font-medium"
+        >
+          <a href="#" class="hover:text-white transition-colors">Home</a>
+          <i class="fa-solid fa-chevron-right text-[9px] text-gray-500"></i>
+          <span class="text-red-300 font-bold">Services & Training</span>
+        </nav>
+
+        <span
+          class="bg-brand-red text-white font-extrabold text-[11px] px-3.5 py-1 rounded-full uppercase tracking-widest inline-block mb-3"
+        >
+          CERTIFICATION | TRAINING | SKILL | AUDIT
+        </span>
+        <h1
+          class="text-3xl sm:text-5xl font-black tracking-tight leading-tight"
+        >
+          Discover Our Services
+        </h1>
+        <p
+          class="text-gray-300 text-sm sm:text-base max-w-2xl mx-auto mt-3 font-normal"
+        >
+          Comprehensive training programs, technical audits, and hands-on skill
+          development powered by Rossari Professional.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. MAIN SERVICES CONTENT & SUCCESS LAB SHOWCASE -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <!-- Left: SUCCESS LAB Brand Badge (Matching Screenshot 1) -->
+          <div class="lg:col-span-4 flex justify-center">
+            <div
+              class="bg-gradient-to-b from-slate-50 to-pink-50/40 border-2 border-pink-100 rounded-3xl p-8 shadow-xl text-center space-y-6 w-full max-w-sm"
+            >
+              <!-- Recreated SUCCESS LAB Graphic Logo -->
+              <div
+                class="relative w-36 h-36 mx-auto flex items-center justify-center"
+              >
+                <!-- Background Circles -->
+                <div
+                  class="absolute inset-0 rounded-full bg-gradient-to-tr from-fuchsia-600 via-pink-500 to-amber-400 opacity-20 blur-md"
+                ></div>
+
+                <div
+                  class="relative w-32 h-32 rounded-full border-4 border-fuchsia-500 bg-white shadow-lg flex flex-col items-center justify-center p-2"
+                >
+                  <!-- Upward Arrows Graphic -->
+                  <div
+                    class="flex items-end justify-center gap-1 text-fuchsia-600 mb-1"
+                  >
+                    <i class="fa-solid fa-circle-arrow-up text-lg"></i>
+                    <i
+                      class="fa-solid fa-circle-arrow-up text-2xl text-pink-500"
+                    ></i>
+                    <i
+                      class="fa-solid fa-circle-arrow-up text-lg text-amber-500"
+                    ></i>
+                  </div>
+                  <span
+                    class="text-xl font-black text-brand-navy tracking-tight leading-none"
+                    >SUCCESS</span
+                  >
+                  <span
+                    class="text-lg font-black text-fuchsia-600 tracking-widest leading-none"
+                    >LAB</span
+                  >
+                </div>
+              </div>
+
+              <div>
+                <span
+                  class="text-[10px] font-black tracking-widest text-fuchsia-700 uppercase block border-t border-b border-fuchsia-200 py-1.5"
+                >
+                  CERTIFICATION | TRAINING | SKILL | AUDIT
+                </span>
+                <p class="text-xs text-gray-500 mt-2">
+                  Rossari Professional Knowledge Center
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Description Copy (Exact Content from Screenshot 1) -->
+          <div class="lg:col-span-8 space-y-6">
+            <h2
+              class="text-2xl sm:text-3xl font-black text-brand-navy tracking-tight"
+            >
+              Empowering Teams for Uncompromised Hygiene & Compliance
+            </h2>
+
+            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+              Our company understand that maintaining hygienic environment is
+              crucial for the health and safety of your staff, clients, and
+              visitors. We offer a comprehensive suite of services designed to
+              support your organization in achieving the highest standards of
+              cleanliness and hygiene. Our services include extensive training
+              programs for housekeeping, laundry, and kitchen staff, thorough
+              audits to ensure compliance with health and safety regulations
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

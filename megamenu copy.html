@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discover Our Services | SUCCESS LAB | Rossari Professional</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome 6 CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                red: "#C8102E",
+                darkred: "#9B0B21",
+                navy: "#0B1B3D",
+                darknavy: "#060E21",
+                success: "#D97706",
+              },
+            },
+            fontFamily: {
+              sans: ["Plus Jakarta Sans", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .page-pattern {
+        background-color: #0b1b3d;
+        background-image:
+          radial-gradient(#c8102e 0.75px, transparent 0.75px),
+          radial-gradient(#c8102e 0.75px, #0b1b3d 0.75px);
+        background-size: 28px 28px;
+        background-position:
+          0 0,
+          14px 14px;
+      }
+      /* Smooth Mega Menu Hover Transition */
+      .mega-menu {
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(10px);
+        transition: all 0.25s ease-in-out;
+      }
+      .has-mega-menu:hover .mega-menu {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+  <body
+    class="font-sans text-gray-800 bg-slate-50 flex flex-col min-h-screen antialiased selection:bg-brand-red selection:text-white"
+  >
+    <!-- 1. TOP ANNOUNCEMENT BAR -->
+    <div
+      class="bg-brand-darknavy text-gray-300 text-xs py-2.5 px-4 border-b border-slate-800"
+    >
+      <div
+        class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-3"
+      >
+        <div class="flex items-center space-x-6">
+          <a
+            href="tel:+912261233800"
+            class="hover:text-white transition-colors flex items-center gap-2"
+          >
+            <i class="fa-solid fa-phone text-brand-red"></i> +91-22-6123 3800
+          </a>
+          <a
+            href="mailto:info@rossari.com"
+            class="hover:text-white transition-colors flex items-center gap-2 hidden sm:flex"
+          >
+            <i class="fa-solid fa-envelope text-brand-red"></i> info@rossari.com
+          </a>
+        </div>
+        <div class="flex items-center space-x-4 text-xs">
+          <span class="text-gray-400 hidden sm:inline"
+            ><i class="fa-solid fa-location-dot text-brand-red mr-1"></i>
+            Vikhroli (W), Mumbai</span
+          >
+          <span class="text-gray-700">|</span>
+          <div class="flex space-x-3 text-sm">
+            <a href="#" class="hover:text-brand-red transition-colors"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="#" class="hover:text-brand-red transition-colors"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+            <a href="#" class="hover:text-brand-red transition-colors"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. NAVIGATION HEADER WITH MEGA MENU -->
+    <header
+      class="bg-white sticky top-0 z-50 shadow-md border-b border-gray-100"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <!-- Logo -->
+          <a href="#" class="flex items-center gap-3 group">
+            <div
+              class="bg-brand-red text-white p-2.5 rounded-xl font-extrabold shadow-md group-hover:bg-brand-darkred transition-colors"
+            >
+              <i class="fa-solid fa-atom text-xl"></i>
+            </div>
+            <div>
+              <span
+                class="text-2xl font-black tracking-tight text-brand-red block leading-none"
+                >ROSSARI</span
+              >
+              <div class="flex items-center gap-1 mt-0.5">
+                <span
+                  class="text-[10px] font-bold tracking-widest text-brand-navy uppercase"
+                  >PROFESSIONAL</span
+                >
+              </div>
+            </div>
+          </a>
+
+          <!-- Desktop Nav Navigation -->
+          <nav
+            class="hidden lg:flex items-center space-x-7 text-xs font-bold tracking-wider uppercase text-gray-700"
+          >
+            <a href="#" class="hover:text-brand-red transition-colors">HOME</a>
+            <a href="#" class="hover:text-brand-red transition-colors"
+              >KNOW ROSSARI PROFESSIONAL</a
+            >
+
+            <!-- PRODUCT SEGMENTS WITH FULL MEGA MENU (RECREATING IMAGE 2) -->
+            <div class="has-mega-menu static py-6">
+              <a
+                href="#"
+                class="hover:text-brand-red transition-colors flex items-center gap-1 cursor-pointer"
+              >
+                PRODUCT SEGMENTS
+                <i
+                  class="fa-solid fa-chevron-down text-[9px] text-gray-400"
+                ></i>
+              </a>
+
+              <!-- FULL-WIDTH MEGA MENU DROPDOWN -->
+              <div
+                class="mega-menu absolute top-full left-0 w-full bg-white shadow-2xl border-t-2 border-brand-red border-b border-gray-200 py-8 px-6 lg:px-12 z-50"
+              >
+                <div class="max-w-7xl mx-auto">
+                  <div class="grid grid-cols-3 gap-8">
+                    <!-- Column 1: Segment 1 & 2 -->
+                    <div class="space-y-6">
+                      <!-- Category 1 -->
+                      <div>
+                        <a
+                          href="#"
+                          class="text-sm font-extrabold text-gray-900 hover:text-brand-red flex items-center gap-2 mb-2 pb-1 border-b border-gray-100"
+                        >
+                          <i
+                            class="fa-solid fa-spray-can-sparkles text-brand-red"
+                          ></i>
+                          Cleaning And Hygiene Solutions
+                        </a>
+                        <p class="text-[11px] text-gray-400 font-normal mt-0.5">
+                          HK, Kitchen, Laundry & Restroom
+                        </p>
+                        <ul
+                          class="space-y-1 text-[11px] text-gray-600 font-medium pl-6"
+                        >
+                          <li>
+                            <a
+                              href="#"
+                              class="hover:text-brand-red flex items-center gap-1.5"
+                              ><span
+                                class="w-1.5 h-1.5 bg-brand-red rounded-full"
+                              ></span>
+                              ROSS (Housekeeping Series)</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              href="#"
+                              class="hover:text-brand-red flex items-center gap-1.5"
+                              ><span
+                                class="w-1.5 h-1.5 bg-amber-500 rounded-full"
+                              ></span>
+                              KICO (Kitchen Hygiene Series)</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              href="#"
+                              class="hover:text-brand-red flex items-center gap-1.5"
+                              ><span
+                                class="w-1.5 h-1.5 bg-sky-500 rounded-full"
+                              ></span>
+                              OSMO (Commercial Laundry)</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              href="#"
+                              class="hover:text-brand-red flex items-center gap-1.5"
+                              ><span
+                                class="w-1.5 h-1.5 bg-brand-navy rounded-full"
+                              ></span>
+                              DR. NANOXA (Infection Control)</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              href="#"
+                              class="hover:text-brand-red flex items-center gap-1.5"
+                              ><span
+                                class="w-1.5 h-1.5 bg-rose-900 rounded-full"
+                              ></span>
+                              FABEL (Food & Beverage CIP)</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              href="#"
+                              class="hover:text-brand-red flex items-center gap-1.5"
+                              ><span
+                                class="w-1.5 h-1.5 bg-slate-700 rounded-full"
+                              ></span>
+                              GEL SERIES (Multipurpose Gels)</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              href="#"
+                              class="hover:text-brand-red flex items-center gap-1.5"
+                              ><span
+                                class="w-1.5 h-1.5 bg-red-600 rounded-full"
+                              ></span>
+                              PRO CLEAR (Retail Series)</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              href="#"
+                              class="hover:text-brand-red flex items-center gap-1.5"
+                              ><span
+                                class="w-1.5 h-1.5 bg-emerald-600 rounded-full"
+                              ></span>
+                              Planta EDITION (Green Series)</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              href="#"
+                              class="hover:text-brand-red flex items-center gap-1.5"
+                              ><span
+                                class="w-1.5 h-1.5 bg-teal-600 rounded-full"
+                              ></span>
+                              naturesani (Waterless Urinals)</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- Category 2 -->
+                      <div>
+                        <a
+                          href="#"
+                          class="text-sm font-extrabold text-gray-900 hover:text-brand-red flex items-center gap-2 mb-2 pb-1 border-b border-gray-100"
+                        >
+                          <i class="fa-solid fa-broom text-brand-red"></i> Mops,
+                          Tools & Equipment
+                        </a>
+                        <ul
+                          class="space-y-1 text-[11px] text-gray-600 font-medium pl-6"
+                        >
+                          <li>
+                            <a href="#" class="hover:text-brand-red"
+                              >Mop Buckets with Wringers & Caddies</a
+                            >
+                          </li>
+                          <li>
+                            <a href="#" class="hover:text-brand-red"
+                              >Handles, String & Microfiber Flat Mops</a
+                            >
+                          </li>
+                          <li>
+                            <a href="#" class="hover:text-brand-red"
+                              >Floor Squeegees, Dustpans & Brushes</a
+                            >
+                          </li>
+                          <li>
+                            <a href="#" class="hover:text-brand-red"
+                              >Wet Floor Safety Signs & Trash Bags</a
+                            >
+                          </li>
+                          <li>
+                            <a href="#" class="hover:text-brand-red"
+                              >Janitorial Housekeeping Carts</a
+                            >
+                          </li>
+                          <li>
+                            <a href="#" class="hover:text-brand-orange"
+                              >Single Disc Floor Scrubbers</a
+                            >
+                          </li>
+                          <li>
+                            <a href="#" class="hover:text-brand-orange"
+                              >Wet & Dry Commercial Vacuums</a
+                            >
+                          </li>
+                          <li>
+                            <a href="#" class="hover:text-brand-orange"
+                              >Escalator Step Cleaning Machines</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    <!-- Column 2: Segment 3 & 4 -->
+                    <div class="space-y-6">
+                      <!-- Category 3 -->
+                      <div>
+                        <a
+                          href="#"
+                          class="text-sm font-extrabold text-gray-900 hover:text-brand-red flex items-center gap-2 mb-2 pb-1 border-b border-gray-100"
+                        >
+                          <i class="fa-solid fa-flask-vial text-brand-red"></i>
+                          Specialty Chemicals
+                        </a>
+                        <ul
+                          class="space-y-1 text-[11px] text-gray-600 font-medium pl-6"
+                        >
+                          <li>
+                            <a href="#" class="hover:text-brand-red"
+                              >High-Purity Performance Enhancers</a
+                            >
+                          </li>
+                          <li>
+                            <a href="#" class="hover:text-brand-red"
+                              >Green Enzyme Catalyst Blends</a
+                            >
+                          </li>
+                          <li>
+                            <a href="#" class="hover:text-brand-red"
+                              >Active Polymer Surfactant Formulations</a
+                            >
+                          </li>
+                          <li>
+                            <a href="#" class="hover:text-brand-red"
+                              >Custom Synthesis & Private Labeling</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- Category 4 -->
+                      <div>
+                        <a
+                          href="#"
+                          class="text-sm font-extrabold text-gray-900 hover:text-brand-red flex items-center gap-2 mb-2 pb-1 border-b border-gray-100"
+                        >
+                          <i class="fa-solid fa-wind text-brand-red"></i>
+                          Freshness, Hygiene, And Packaging
+                        </a>
+                        <ul
+                          class="space-y-1 text-[11px] text-gray-600 font-medium pl-6"
+                        >
+                          <li>
+                            <a href="#" class="hover:text-brand-red"
+                              >Automatic Air Fragrance Dispensers</a
+                            >
+                          </li>
+                          <li>
+                            <a href="#" class="hover:text-brand-red"
+                              >Industrial Odor Neutralizing Sprays</a
+                            >
+                          </li>
+                          <li>
+                            <a href="#" class="hover:text-brand-red"
+                              >Commercial Tissue Systems & Holders</a
+                            >
+                          </li>
+                          <li>
+                            <a href="#" class="hover:text-brand-red"
+                              >Protective Hygiene Food Packaging</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    <!-- Column 3: Segment 5 & 6 -->
+                    <div class="space-y-6">
+                      <!-- Category 5 -->
+                      <div>
+                        <a
+                          href="#"
+                          class="text-sm font-extrabold text-gray-900 hover:text-brand-red flex items-center gap-2 mb-2 pb-1 border-b border-gray-100"
+                        >
+                          <i
+                            class="fa-solid fa-boxes-packing text-brand-red"
+                          ></i>
+                          Aerosol, Disposable Products
+                        </a>
+                        <ul
+                          class="space-y-1 text-[11px] text-gray-600 font-medium pl-6"
+                        >
+                          <li>
+                            <a
+                              href="#"
+                              class="hover:text-brand-red flex items-center gap-1.5"
+                              ><span
+                                class="w-1.5 h-1.5 bg-purple-700 rounded-full"
+                              ></span>
+                              Airoseal (Air Freshener Refills)</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              href="#"
+                              class="hover:text-brand-red flex items-center gap-1.5"
+                              ><span
+                                class="w-1.5 h-1.5 bg-emerald-700 rounded-full"
+                              ></span>
+                              Green World (B2B Recycled Tissues)</a
+                            >
+                          </li>
+                          <li>
+                            <a
+                              href="#"
+                              class="hover:text-brand-red flex items-center gap-1.5"
+                              ><span
+                                class="w-1.5 h-1.5 bg-red-700 rounded-full"
+                              ></span>
+                              CONCORD (Retail Virgin Fiber Tissues)</a
+                            >
+                          </li>
+                          <li>
+                            <a href="#" class="hover:text-brand-red"
+                              >Disinfectant Aerosols & Sprays</a
+                            >
+                          </li>
+                          <li>
+                            <a href="#" class="hover:text-brand-red"
+                              >Nitrile & Latex Disposable Gloves</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+
+                      <!-- Category 6 -->
+                      <div>
+                        <a
+                          href="#"
+                          class="text-sm font-extrabold text-gray-900 hover:text-brand-red flex items-center gap-2 mb-2 pb-1 border-b border-gray-100"
+                        >
+                          <i
+                            class="fa-solid fa-hospital-user text-brand-red"
+                          ></i>
+                          Clinical And Surgical Disinfection
+                        </a>
+                        <ul
+                          class="space-y-1 text-[11px] text-gray-600 font-medium pl-6"
+                        >
+                          <li>
+                            <a href="#" class="hover:text-brand-red"
+                              >Optus Medical Consumables</a
+                            >
+                          </li>
+                          <li>
+                            <a href="#" class="hover:text-brand-red"
+                              >Dr. Nanoxa OT Surface Disinfectants</a
+                            >
+                          </li>
+                          <li>
+                            <a href="#" class="hover:text-brand-red"
+                              >Surgical Antiseptic Hand Rubs</a
+                            >
+                          </li>
+                          <li>
+                            <a href="#" class="hover:text-brand-red"
+                              >Air Sterilization & Fogging Liquids</a
+                            >
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Active Page Indicator -->
+            <a href="#" class="text-brand-red border-b-2 border-brand-red pb-1"
+              >SERVICES</a
+            >
+
+            <a href="#" class="hover:text-brand-red transition-colors"
+              >PRIVATE LABEL EXPERTISE</a
+            >
+            <a href="#" class="hover:text-brand-red transition-colors"
+              >CAREERS</a
+            >
+            <a href="#contact" class="hover:text-brand-red transition-colors"
+              >CONTACT US</a
+            >
+          </nav>
+
+          <!-- Search & Action -->
+          <div class="flex items-center space-x-3">
+            <a
+              href="#contact"
+              class="hidden sm:inline-flex items-center gap-2 bg-brand-red hover:bg-brand-darkred text-white text-xs font-bold px-5 py-2.5 rounded-full shadow-md transition-all"
+            >
+              <span>Book Training</span>
+              <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 3. PAGE HEADER & BREADCRUMB -->
+    <section
+      class="page-pattern text-white py-14 sm:py-20 relative overflow-hidden"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <!-- Breadcrumb -->
+        <nav
+          class="flex items-center space-x-2 text-xs text-gray-300 mb-6 font-medium"
+        >
+          <a href="#" class="hover:text-white transition-colors">Home</a>
+          <i class="fa-solid fa-chevron-right text-[9px] text-gray-500"></i>
+          <a href="#" class="hover:text-white transition-colors">Services</a>
+          <i class="fa-solid fa-chevron-right text-[9px] text-gray-500"></i>
+          <span class="text-red-300 font-bold">Discover Our Services</span>
+        </nav>
+
+        <div class="text-center max-w-3xl mx-auto space-y-4">
+          <span
+            class="bg-brand-red text-white font-extrabold text-[11px] px-3.5 py-1 rounded-full uppercase tracking-widest"
+          >
+            CAPABILITY & AUDIT PROGRAM
+          </span>
+          <h1
+            class="text-3xl sm:text-5xl font-black tracking-tight leading-tight"
+          >
+            Discover Our Services
+          </h1>
+          <p
+            class="text-gray-300 text-sm sm:text-base leading-relaxed font-normal"
+          >
+            Comprehensive hygiene training, health & safety compliance audits,
+            technical resource study materials, and product orientation powered
+            by **SUCCESS LAB**.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MAIN SERVICES CONTENT SECTION (RECREATING IMAGE 1 CONTENT) -->
+    <section class="py-16 bg-white border-b border-gray-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <!-- Left: SUCCESS LAB Brand Badge (Recreating Screenshot Logo) -->
+          <div class="lg:col-span-4 flex justify-center">
+            <div
+              class="bg-gradient-to-tr from-amber-500 via-rose-500 to-indigo-600 rounded-3xl p-1 shadow-2xl w-full max-w-sm"
+            >
+              <div class="bg-white rounded-[22px] p-8 text-center space-y-4">
+                <!-- Success Lab Graphic Logo -->
+                <div
+                  class="relative w-28 h-28 mx-auto bg-gradient-to-tr from-rose-500 to-amber-400 rounded-full flex flex-col items-center justify-center text-white shadow-lg"
+                >
+                  <i class="fa-solid fa-graduation-cap text-4xl mb-1"></i>
+                  <div class="flex space-x-1 text-[10px]">
+                    <i class="fa-solid fa-star text-yellow-300"></i>
+                    <i class="fa-solid fa-star text-yellow-300"></i>
+                    <i class="fa-solid fa-star text-yellow-300"></i>
+                  </div>
+                </div>
+
+                <div class="space-y-1">
+                  <h2
+                    class="text-2xl font-black text-slate-900 tracking-tight leading-none"
+                  >
+                    SUCCESS LAB
+                  </h2>
+                  <span
+                    class="text-[9px] font-extrabold text-brand-red tracking-widest uppercase block"
+                  >
+                    CERTIFICATION | TRAINING | SKILL | AUDIT
+                  </span>
+                </div>
+
+                <div
+                  class="pt-3 border-t border-gray-100 flex justify-center gap-2 text-[10px] font-bold text-gray-500"
+                >
+                  <span
+                    ><i class="fa-solid fa-circle-check text-emerald-500"></i>
+                    Certified Staff</span
+                  >
+                  <span
+                    ><i class="fa-solid fa-circle-check text-emerald-500"></i>
+                    Audit Reports</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Discover Our Services Copy (Exact text from screenshot) -->
+          <div class="lg:col-span-8 space-y-6">
+            <span
+              class="text-brand-red font-extrabold text-xs uppercase tracking-widest bg-red-50 px-3 py-1 rounded-full border border-red-100"
+              >TECHNICAL HYGIENE SUPPORT</span
+            >
+
+            <p class="text-gray-700 text-sm sm:text-base leading-relaxed">
+              Our company understand that maintaining hygienic environment is
+              crucial for the health and safety of your staff, clients, and
+              visitors. We offer a comprehensive suite of services designed to
+              support your organization in achieving the highest standards of
+              cleanliness and hygiene. Our services include extensive training
+              programs for housekeeping, laundry, and kitchen staff, thorough
+              audits to ensure compliance with health and safety regulations,
+              and a wide range of resources and technical support to maximize
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

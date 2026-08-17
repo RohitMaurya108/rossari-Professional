@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mops, Tools & Equipment | Rossari Professional</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome 6 CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                red: "#C8102E",
+                darkred: "#9B0B21",
+                navy: "#0B1B3D",
+                darknavy: "#060E21",
+                orange: "#E65100", // Equipment logo theme orange
+              },
+            },
+            fontFamily: {
+              sans: ["Plus Jakarta Sans", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .page-pattern {
+        background-color: #0b1b3d;
+        background-image:
+          radial-gradient(#c8102e 0.75px, transparent 0.75px),
+          radial-gradient(#c8102e 0.75px, #0b1b3d 0.75px);
+        background-size: 28px 28px;
+        background-position:
+          0 0,
+          14px 14px;
+      }
+      .filter-btn.active {
+        background-color: #c8102e;
+        color: #ffffff;
+        border-color: #c8102e;
+      }
+    </style>
+  </head>
+  <body
+    class="font-sans text-gray-800 bg-slate-50 flex flex-col min-h-screen antialiased selection:bg-brand-red selection:text-white"
+  >
+    <!-- 3. PAGE HEADER & BREADCRUMB -->
+    <section
+      class="page-pattern text-white py-14 sm:py-20 relative overflow-hidden"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <!-- Breadcrumb -->
+        <nav
+          class="flex items-center space-x-2 text-xs text-gray-300 mb-6 font-medium"
+        >
+          <a href="/" class="hover:text-white transition-colors">Home</a>
+          <i class="fa-solid fa-chevron-right text-[9px] text-gray-500"></i>
+          <a href="/products" class="hover:text-white transition-colors"
+            >Product Segments</a
+          >
+          <i class="fa-solid fa-chevron-right text-[9px] text-gray-500"></i>
+          <span class="text-red-300 font-bold"
+            ><a
+              href="/mops-tools-equipment/"
+              class="hover:text-white transition-colors"
+              >Mops, Tools & Equipment</a
+            ></span
+          >
+        </nav>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-8 space-y-4">
+            <span
+              class="bg-brand-red text-white font-extrabold text-[11px] px-3.5 py-1 rounded-full uppercase tracking-widest"
+            >
+              Janitorial Hardware & Machinery
+            </span>
+            <h1
+              class="text-3xl sm:text-5xl font-black tracking-tight leading-tight"
+            >
+              Mops, Tools & Equipment
+            </h1>
+            <p
+              class="text-gray-300 text-sm sm:text-base max-w-3xl leading-relaxed font-normal"
+            >
+              We offers a wide range of top-quality mopping tools and equipment
+              including mop buckets with wringers, durable mop handles and
+              heads, cleaning solutions, scrub brushes, microfiber cloths,
+              rubber gloves, dustpans, floor squeegees, wet floor signs, trash
+              bags, spray bottles, bucket caddies, mop carts. Trust us for
+              efficient and effective cleaning solutions. The application varies
+              from floor, escalator, glass, window panes, etc.
+            </p>
+          </div>
+
+          <!-- Applications badge -->
+          <div
+            style="display: none"
+            ="lg:col-span-4 flex justify-start lg:justify-end"
+          >
+            <div
+              class="bg-white/10 backdrop-blur-md border border-white/20 p-5 rounded-2xl text-center space-y-3 w-full sm:w-auto"
+            >
+              <div class="text-3xl font-black text-red-300">
+                Versatile Application
+              </div>
+              <div class="text-xs text-gray-200 font-medium">
+                Floors, Escalators, Glass & Window Panes
+              </div>
+              <div
+                class="pt-2 border-t border-white/10 flex justify-center gap-4 text-xs text-emerald-400 font-bold"
+              >
+                <span
+                  ><i class="fa-solid fa-shield-halved mr-1"></i>
+                  Heavy-Duty</span
+                >
+                <span
+                  ><i class="fa-solid fa-gears mr-1"></i> Commercial Grade</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CATEGORY SPLIT PILLARS (RECREATING SCREENSHOT BADGES) -->
+    <section class="py-12 bg-white border-b border-gray-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-8">
+          <span
+            class="text-brand-red font-extrabold text-xs uppercase tracking-widest"
+            >SELECT HARDWARE CATEGORY</span
+          >
+          <h2 class="text-2xl sm:text-3xl font-black text-gray-900 mt-1">
+            Explore Commercial Hardware Divisions
+          </h2>
+          <div class="w-12 h-1 bg-brand-red mx-auto mt-2 rounded-full"></div>
+        </div>
+
+        <!-- Two Category Badges matching Image -->
+        <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <!-- Badge 1: MOPS & TOOLS -->
+          <a
+            href="https://rossariprofessional.com/mops-and-tools/"
+            class="bg-gradient-to-r from-red-700 via-brand-red to-red-800 text-white rounded-3xl p-8 shadow-xl hover:shadow-2xl hover:scale-105 transition-all flex flex-col items-center justify-center text-center group border-2 border-red-600"
+          >
+            <div
+              class="bg-white/10 p-4 rounded-2xl mb-3 border border-white/20"
+            >
+              <i class="fa-solid fa-broom text-4xl text-white"></i>
+            </div>
+            <span
+              class="text-3xl font-black tracking-widest uppercase bg-white text-brand-red px-6 py-2 rounded-2xl shadow-md"
+            >
+              MOPS & TOOLS
+            </span>
+            <p class="text-xs text-red-100 mt-3 font-medium">
+              Mop buckets, handles, microfiber pads, squeegees, caddies & safety
+              signs.
+            </p>
+          </a>
+
+          <!-- Badge 2: EQUIPMENT -->
+          <a
+            href="https://rossariprofessional.com/equipment/"
+            class="bg-gradient-to-r from-orange-600 via-brand-orange to-amber-700 text-white rounded-3xl p-8 shadow-xl hover:shadow-2xl hover:scale-105 transition-all flex flex-col items-center justify-center text-center group border-2 border-orange-500"
+          >
+            <div
+              class="bg-white/10 p-4 rounded-2xl mb-3 border border-white/20"
+            >
+              <i class="fa-solid fa-gears text-4xl text-white"></i>
+            </div>
+            <span
+              class="text-3xl font-black tracking-widest uppercase bg-white text-brand-orange px-6 py-2 rounded-2xl shadow-md"
+            >
+              EQUIPMENT
+            </span>
+            <p class="text-xs text-orange-100 mt-3 font-medium">
+              Floor scrubbers, wet & dry vacuums, escalator cleaners & auto
+              scrubbers.
+            </p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. DIVISION 1: MOPS & TOOLS DIRECTORY -->
+    <section style="display: none" id="mops-tools" class="py-16 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="flex flex-col sm:flex-row justify-between items-start sm:items-end mb-10 pb-4 border-b border-gray-200 gap-4"
+        >
+          <div>
+            <span
+              class="text-brand-red font-extrabold text-xs uppercase tracking-widest bg-red-50 px-3 py-1 rounded-full border border-red-100"
+              >DIVISION 01</span
+            >
+            <h2 class="text-3xl font-black text-gray-900 tracking-tight mt-2">
+              Mops & Manual Cleaning Tools
+            </h2>
+          </div>
+          <a
+            href="#contact"
+            class="text-xs font-bold text-brand-red hover:underline flex items-center gap-1"
+            >Request Tools Catalog <i class="fa-solid fa-arrow-right"></i
+          ></a>
+        </div>
+
+        <!-- Product Cards Grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Tool 1 -->
+          <div
+            class="bg-white rounded-2xl border border-gray-200 p-6 shadow-md hover:shadow-xl transition-all flex flex-col justify-between"
+          >
+            <div>
+              <div
+                class="w-12 h-12 bg-red-100 text-brand-red rounded-xl flex items-center justify-center text-2xl font-bold mb-4"
+              >
+                <i class="fa-solid fa-bucket"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-gray-900 mb-2">
+                Mop Buckets with Wringers
+              </h3>
+              <p class="text-gray-600 text-xs leading-relaxed mb-4">
+                Single and double bucket caddies with heavy-duty down-press and
+                side-press wringers for efficient water extraction.
+              </p>
+              <ul class="text-xs text-gray-500 space-y-1.5 mb-6">
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red"></i> 20L - 36L
+                  Capacity Options
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red"></i> Non-Marking
+                  Castor Wheels
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red"></i> Color-coded
+                  for Cross-Contamination Control
+                </li>
+              </ul>
+            </div>
+            <a
+              href="#contact"
+              class="text-xs font-bold text-brand-red hover:text-brand-darkred"
+              >Enquire Bucket Caddies →</a
+            >
+          </div>
+
+          <!-- Tool 2 -->
+          <div
+            class="bg-white rounded-2xl border border-gray-200 p-6 shadow-md hover:shadow-xl transition-all flex flex-col justify-between"
+          >
+            <div>
+              <div
+                class="w-12 h-12 bg-red-100 text-brand-red rounded-xl flex items-center justify-center text-2xl font-bold mb-4"
+              >
+                <i class="fa-solid fa-broom"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-gray-900 mb-2">
+                Handles, String & Flat Mops
+              </h3>
+              <p class="text-gray-600 text-xs leading-relaxed mb-4">
+                High-durability aluminum & telescopic handles with premium
+                cotton string and ultra-absorbent microfiber flat mop pads.
+              </p>
+              <ul class="text-xs text-gray-500 space-y-1.5 mb-6">
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red"></i> Microfiber
+                  Flat Mops (40cm / 60cm)
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red"></i> Heavy Duty
+                  Kentucky Mop Heads
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red"></i> Telescopic
+                  Handles for High Reach
+                </li>
+              </ul>
+            </div>
+            <a
+              href="#contact"
+              class="text-xs font-bold text-brand-red hover:text-brand-darkred"
+              >Enquire Mop Range →</a
+            >
+          </div>
+
+          <!-- Tool 3 -->
+          <div
+            class="bg-white rounded-2xl border border-gray-200 p-6 shadow-md hover:shadow-xl transition-all flex flex-col justify-between"
+          >
+            <div>
+              <div
+                class="w-12 h-12 bg-red-100 text-brand-red rounded-xl flex items-center justify-center text-2xl font-bold mb-4"
+              >
+                <i class="fa-solid fa-border-all"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-gray-900 mb-2">
+                Microfiber Cloths & Rubber Gloves
+              </h3>
+              <p class="text-gray-600 text-xs leading-relaxed mb-4">
+                Lint-free microfiber dusting cloths and industrial rubber gloves
+                engineered for commercial chemical handling.
+              </p>
+              <ul class="text-xs text-gray-500 space-y-1.5 mb-6">
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red"></i> 300 GSM
+                  Color-Coded Microfibers
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red"></i> Heavy-Duty
+                  Chemical Resistant Gloves
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red"></i> Scratch-Free
+                  Glass Cleaning Cloths
+                </li>
+              </ul>
+            </div>
+            <a
+              href="#contact"
+              class="text-xs font-bold text-brand-red hover:text-brand-darkred"
+              >Enquire Microfiber Line →</a
+            >
+          </div>
+
+          <!-- Tool 4 -->
+          <div
+            class="bg-white rounded-2xl border border-gray-200 p-6 shadow-md hover:shadow-xl transition-all flex flex-col justify-between"
+          >
+            <div>
+              <div
+                class="w-12 h-12 bg-red-100 text-brand-red rounded-xl flex items-center justify-center text-2xl font-bold mb-4"
+              >
+                <i class="fa-solid fa-rug"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-gray-900 mb-2">
+                Floor Squeegees & Dustpans
+              </h3>
+              <p class="text-gray-600 text-xs leading-relaxed mb-4">
+                Reinforced twin-blade rubber squeegees for water removal and
+                heavy-duty lobby dustpans with closed lids.
+              </p>
+              <ul class="text-xs text-gray-500 space-y-1.5 mb-6">
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red"></i> 45cm / 55cm /
+                  75cm Floor Squeegees
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red"></i> Lobby Dustpan
+                  Set with Windproof Lid
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red"></i> Ergonomic
+                  Long Handles
+                </li>
+              </ul>
+            </div>
+            <a
+              href="#contact"
+              class="text-xs font-bold text-brand-red hover:text-brand-darkred"
+              >Enquire Squeegees →</a
+            >
+          </div>
+
+          <!-- Tool 5 -->
+          <div
+            class="bg-white rounded-2xl border border-gray-200 p-6 shadow-md hover:shadow-xl transition-all flex flex-col justify-between"
+          >
+            <div>
+              <div
+                class="w-12 h-12 bg-red-100 text-brand-red rounded-xl flex items-center justify-center text-2xl font-bold mb-4"
+              >
+                <i class="fa-solid fa-triangle-exclamation"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-gray-900 mb-2">
+                Wet Floor Signs & Trash Bags
+              </h3>
+              <p class="text-gray-600 text-xs leading-relaxed mb-4">
+                High-visibility safety warning signs and heavy-duty commercial
+                trash liners for leakproof waste disposal.
+              </p>
+              <ul class="text-xs text-gray-500 space-y-1.5 mb-6">
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red"></i> A-Frame
+                  Folding "Caution Wet Floor" Signs
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red"></i> Heavy Duty
+                  LDPE / HDPE Trash Liners
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red"></i> Color-Coded
+                  Segregation Bags
+                </li>
+              </ul>
+            </div>
+            <a
+              href="#contact"
+              class="text-xs font-bold text-brand-red hover:text-brand-darkred"
+              >Enquire Safety & Liners →</a
+            >
+          </div>
+
+          <!-- Tool 6 -->
+          <div
+            class="bg-white rounded-2xl border border-gray-200 p-6 shadow-md hover:shadow-xl transition-all flex flex-col justify-between"
+          >
+            <div>
+              <div
+                class="w-12 h-12 bg-red-100 text-brand-red rounded-xl flex items-center justify-center text-2xl font-bold mb-4"
+              >
+                <i class="fa-solid fa-cart-flatbed font-bold"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-gray-900 mb-2">
+                Janitorial Carts & Bucket Caddies
+              </h3>
+              <p class="text-gray-600 text-xs leading-relaxed mb-4">
+                Multi-tiered housekeeping trolleys equipped with trash bags, mop
+                holders, spray bottle racks, and bucket caddies.
+              </p>
+              <ul class="text-xs text-gray-500 space-y-1.5 mb-6">
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red"></i> Hotel &
+                  Commercial Housekeeping Carts
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red"></i> Multi-Tray
+                  Utility Organizers
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red"></i> Heavy Duty
+                  Plastic Spray Bottles (500ml / 1L)
+                </li>
+              </ul>
+            </div>
+            <a
+              href="#contact"
+              class="text-xs font-bold text-brand-red hover:text-brand-darkred"
+              >Enquire Janitorial Carts →</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. DIVISION 2: EQUIPMENT DIRECTORY -->
+    <section
+      style="display: none"
+      id="equipment"
+      class="py-16 bg-white border-t border-gray-200"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="flex flex-col sm:flex-row justify-between items-start sm:items-end mb-10 pb-4 border-b border-gray-200 gap-4"
+        >
+          <div>
+            <span
+              class="text-brand-orange font-extrabold text-xs uppercase tracking-widest bg-orange-50 px-3 py-1 rounded-full border border-orange-100"
+              >DIVISION 02</span
+            >
+            <h2 class="text-3xl font-black text-gray-900 tracking-tight mt-2">
+              Commercial Cleaning Machinery & Equipment
+            </h2>
+          </div>
+          <a
+            href="#contact"
+            class="text-xs font-bold text-brand-orange hover:underline flex items-center gap-1"
+            >Request Machinery Demo <i class="fa-solid fa-arrow-right"></i
+          ></a>
+        </div>
+
+        <!-- Equipment Grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Equip 1 -->
+          <div
+            class="bg-slate-50 rounded-2xl border border-gray-200 p-6 shadow-md hover:shadow-xl transition-all flex flex-col justify-between"
+          >
+            <div>
+              <div
+                class="w-12 h-12 bg-orange-100 text-brand-orange rounded-xl flex items-center justify-center text-2xl font-bold mb-4"
+              >
+                <i class="fa-solid fa-dharmachakra"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-gray-900 mb-2">
+                Single Disc Floor Scrubbers
+              </h3>
+              <p class="text-gray-600 text-xs leading-relaxed mb-4">
+                High-torque single disc machines for floor scrubbing, buffing,
+                carpet shampooing, and marble crystallization.
+              </p>
+              <ul class="text-xs text-gray-500 space-y-1.5 mb-6">
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-orange"></i> 17"
+                  Scrubbing Deck with Pad Holder
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-orange"></i> Dual Speed
+                  Scrubbing & Buffing
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-orange"></i> Solution
+                  Tank Attachment
+                </li>
+              </ul>
+            </div>
+            <a
+              href="#contact"
+              class="text-xs font-bold text-brand-orange hover:underline"
+              >Enquire Single Disc Machines →</a
+            >
+          </div>
+
+          <!-- Equip 2 -->
+          <div
+            class="bg-slate-50 rounded-2xl border border-gray-200 p-6 shadow-md hover:shadow-xl transition-all flex flex-col justify-between"
+          >
+            <div>
+              <div
+                class="w-12 h-12 bg-orange-100 text-brand-orange rounded-xl flex items-center justify-center text-2xl font-bold mb-4"
+              >
+                <i class="fa-solid fa-wind"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-gray-900 mb-2">
+                Commercial Wet & Dry Vacuums
+              </h3>
+              <p class="text-gray-600 text-xs leading-relaxed mb-4">
+                Heavy-duty industrial vacuum cleaners with high suction bypass
+                motors for water recovery and deep dust extraction.
+              </p>
+              <ul class="text-xs text-gray-500 space-y-1.5 mb-6">
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-orange"></i> 30L / 70L
+                  Stainless Steel Tanks
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-orange"></i> Twin Motor
+                  High Vacuum Suction
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-orange"></i> Washable
+                  HEPA Filters
+                </li>
+              </ul>
+            </div>
+            <a
+              href="#contact"
+              class="text-xs font-bold text-brand-orange hover:underline"
+              >Enquire Vacuums →</a
+            >
+          </div>
+
+          <!-- Equip 3 -->
+          <div
+            class="bg-slate-50 rounded-2xl border border-gray-200 p-6 shadow-md hover:shadow-xl transition-all flex flex-col justify-between"
+          >
+            <div>
+              <div
+                class="w-12 h-12 bg-orange-100 text-brand-orange rounded-xl flex items-center justify-center text-2xl font-bold mb-4"
+              >
+                <i class="fa-solid fa-stairs"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-gray-900 mb-2">
+                Escalator Cleaning Machines
+              </h3>
+              <p class="text-gray-600 text-xs leading-relaxed mb-4">
+                Specialized step and escalator groove sweepers equipped with dry
+                dust vacuuming and wet scrubbing brushes.
+              </p>
+              <ul class="text-xs text-gray-500 space-y-1.5 mb-6">
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-orange"></i> Fits All
+                  Standard Escalator Treads
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-orange"></i>
+                  Counter-Rotating Brush System
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-orange"></i> Integrated
+                  Dry Vacuum Head
+                </li>
+              </ul>
+            </div>
+            <a
+              href="#contact"
+              class="text-xs font-bold text-brand-orange hover:underline"
+              >Enquire Escalator Cleaners →</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. APPLICATION FIELDS SECTION (DISPLAYING TEXT FROM SCREENSHOT) -->
+    <section style="display: none" class="py-16 bg-slate-900 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-2">
+          <span
+            class="bg-brand-red/30 text-red-300 font-bold text-xs px-3 py-1 rounded-full uppercase tracking-wider border border-brand-red/50"
+            >VERSATILE APPLICATIONS</span
+          >
+          <h2 class="text-3xl font-black">Designed for Diverse Surfaces</h2>
+          <p class="text-gray-400 text-xs sm:text-sm">
+            The application varies from floor, escalator, glass, window panes,
+            etc.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+          <!-- Field 1 -->
+          <div
+            class="bg-slate-800/80 border border-slate-700 p-6 rounded-2xl space-y-3 hover:border-brand-red transition-all"
+          >
+            <div
+              class="w-14 h-14 bg-brand-red/20 text-brand-red rounded-xl mx-auto flex items-center justify-center text-2xl"
+            >
+              <i class="fa-solid fa-layer-group"></i>
+            </div>
+            <h3 class="font-bold text-white text-base">Floors & Tiles</h3>
+            <p class="text-xs text-gray-400">
+              Marble, granite, terrazzo, vinyl, and epoxied industrial floors.
+            </p>
+          </div>
+
+          <!-- Field 2 -->
+          <div
+            class="bg-slate-800/80 border border-slate-700 p-6 rounded-2xl space-y-3 hover:border-brand-orange transition-all"
+          >
+            <div
+              class="w-14 h-14 bg-brand-orange/20 text-brand-orange rounded-xl mx-auto flex items-center justify-center text-2xl"
+            >
+              <i class="fa-solid fa-stairs"></i>
+            </div>
+            <h3 class="font-bold text-white text-base">Escalator Treads</h3>
+            <p class="text-xs text-gray-400">
+              Commercial mall, airport, and metro station escalator treads.
+            </p>
+          </div>
+
+          <!-- Field 3 -->
+          <div
+            class="bg-slate-800/80 border border-slate-700 p-6 rounded-2xl space-y-3 hover:border-brand-red transition-all"
+          >
+            <div
+              class="w-14 h-14 bg-brand-red/20 text-brand-red rounded-xl mx-auto flex items-center justify-center text-2xl"
+            >
+              <i class="fa-solid fa-window-maximize"></i>
+            </div>
+            <h3 class="font-bold text-white text-base">Glass & Windows</h3>
+            <p class="text-xs text-gray-400">
+              High-rise window glass panes, mirrors, and glass facades.
+            </p>
+          </div>
+
+          <!-- Field 4 -->
+          <div
+            class="bg-slate-800/80 border border-slate-700 p-6 rounded-2xl space-y-3 hover:border-emerald-500 transition-all"
+          >
+            <div
+              class="w-14 h-14 bg-emerald-500/20 text-emerald-400 rounded-xl mx-auto flex items-center justify-center text-2xl"
+            >
+              <i class="fa-solid fa-restroom"></i>
+            </div>
+            <h3 class="font-bold text-white text-base">Restrooms & Kitchens</h3>
+            <p class="text-xs text-gray-400">
+              Commercial food prep zones, wet washrooms, and lobbies.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. INQUIRY FORM -->
+    <section
+      style="display: none"
+      id="contact"
+      class="py-20 bg-slate-50 relative"
+    >
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div
+          class="bg-white text-gray-900 rounded-3xl p-8 sm:p-12 shadow-2xl border border-gray-200 space-y-6"
+        >
+          <div class="text-center space-y-2 border-b pb-6">
+            <span
+              class="text-brand-red font-extrabold text-xs uppercase tracking-wider"
+              >HARDWARE & MACHINERY INQUIRY</span
+            >
+            <h2 class="text-2xl sm:text-3xl font-black text-gray-900">
+              Request Product Quotation or Demo
+            </h2>
+            <p class="text-gray-500 text-xs sm:text-sm">
+              Inquire about bulk mop tools, janitorial trolleys, or schedule an
+              equipment demonstration.
+            </p>
+          </div>
+
+          <form class="space-y-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label
+                  class="block text-[11px] font-bold text-gray-700 uppercase mb-1"
+                  >Your Name *</label
+                >
+                <input
+                  type="text"
+                  required
+                  placeholder="John Doe"
+                  class="w-full bg-slate-50 border rounded-lg p-3 text-xs focus:border-brand-red focus:outline-none"
+                />
+              </div>
+              <div>
+                <label
+                  class="block text-[11px] font-bold text-gray-700 uppercase mb-1"
+                  >Company / Facility *</label
+                >
+                <input
+                  type="text"
+                  required
+                  placeholder="Hotel / Hospital / Facility Management"
+                  class="w-full bg-slate-50 border rounded-lg p-3 text-xs focus:border-brand-red focus:outline-none"
+                />
+              </div>
+              <div>
+                <label
+                  class="block text-[11px] font-bold text-gray-700 uppercase mb-1"
+                  >Email Address *</label
+                >
+                <input
+                  type="email"
+                  required
+                  placeholder="john@company.com"
+                  class="w-full bg-slate-50 border rounded-lg p-3 text-xs focus:border-brand-red focus:outline-none"
+                />
+              </div>
+              <div>
+                <label
+                  class="block text-[11px] font-bold text-gray-700 uppercase mb-1"
+                  >Phone Number *</label
+                >
+                <input
+                  type="tel"
+                  required
+                  placeholder="+91 98765 43210"
+                  class="w-full bg-slate-50 border rounded-lg p-3 text-xs focus:border-brand-red focus:outline-none"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label
+                class="block text-[11px] font-bold text-gray-700 uppercase mb-1"
+                >Select Hardware Category</label
+              >
+              <select
+                class="w-full bg-slate-50 border rounded-lg p-3 text-xs focus:border-brand-red focus:outline-none"
+              >
+                <option>MOPS & TOOLS - Mop Buckets with Wringers</option>
+                <option>
+                  MOPS & TOOLS - Handles, Microfiber Mops & Dustpans
+                </option>
+                <option>
+                  MOPS & TOOLS - Squeegees, Rubber Gloves & Safety Signs
+                </option>
+                <option>MOPS & TOOLS - Janitorial Housekeeping Carts</option>
+                <option>
+                  EQUIPMENT - Single Disc Floor Scrubbing Machines
+                </option>
+                <option>EQUIPMENT - Wet & Dry Commercial Vacuums</option>
+                <option>EQUIPMENT - Escalator Step Cleaning Machines</option>
+              </select>
+            </div>
+
+            <div>
+              <label
+                class="block text-[11px] font-bold text-gray-700 uppercase mb-1"
+                >Requirement Details</label
+              >
+              <textarea
+                rows="3"
+                placeholder="Specify quantity, application area (floor, glass, escalator), or demo date..."
+                class="w-full bg-slate-50 border rounded-lg p-3 text-xs focus:border-brand-red focus:outline-none"
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="w-full bg-brand-red hover:bg-brand-darkred text-white text-xs font-bold uppercase tracking-widest py-4 rounded-xl shadow-lg transition-all"
+            >
+              Submit Hardware Inquiry
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

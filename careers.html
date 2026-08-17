@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Careers @ RP | Rossari Professional</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome 6 CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                red: "#C8102E",
+                darkred: "#9B0B21",
+                navy: "#0B1B3D",
+                darknavy: "#060E21",
+              },
+            },
+            fontFamily: {
+              sans: ["Plus Jakarta Sans", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .page-pattern {
+        background-color: #0b1b3d;
+        background-image:
+          radial-gradient(#c8102e 0.75px, transparent 0.75px),
+          radial-gradient(#c8102e 0.75px, #0b1b3d 0.75px);
+        background-size: 28px 28px;
+        background-position:
+          0 0,
+          14px 14px;
+      }
+      .tab-btn.active {
+        background-color: #c8102e;
+        color: #ffffff;
+        box-shadow: 0 4px 14px rgba(200, 16, 46, 0.3);
+      }
+    </style>
+  </head>
+  <body
+    class="font-sans text-gray-800 bg-slate-50 flex flex-col min-h-screen antialiased selection:bg-brand-red selection:text-white"
+  >
+    <!-- 1. TOP ANNOUNCEMENT BAR -->
+    <div
+      class="bg-brand-darknavy text-gray-300 text-xs py-2.5 px-4 border-b border-slate-800"
+    >
+      <div
+        class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-3"
+      >
+        <div class="flex items-center space-x-6">
+          <a
+            href="tel:+912261233800"
+            class="hover:text-white transition-colors flex items-center gap-2"
+          >
+            <i class="fa-solid fa-phone text-brand-red"></i> +91-22-6123 3800
+          </a>
+          <a
+            href="mailto:info@rossari.com"
+            class="hover:text-white transition-colors flex items-center gap-2 hidden sm:flex"
+          >
+            <i class="fa-solid fa-envelope text-brand-red"></i> info@rossari.com
+          </a>
+        </div>
+        <div class="flex items-center space-x-4 text-xs">
+          <span class="text-gray-400 hidden sm:inline"
+            ><i class="fa-solid fa-location-dot text-brand-red mr-1"></i>
+            Vikhroli (W), Mumbai</span
+          >
+          <span class="text-gray-700">|</span>
+          <div class="flex space-x-3 text-sm">
+            <a href="#" class="hover:text-brand-red transition-colors"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="#" class="hover:text-brand-red transition-colors"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+            <a href="#" class="hover:text-brand-red transition-colors"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. NAVIGATION HEADER WITH MEGA MENU -->
+    <header
+      class="bg-white sticky top-0 z-50 shadow-md border-b border-gray-100"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <!-- Logo -->
+          <a href="index.html" class="flex items-center gap-3 group">
+            <div
+              class="bg-brand-red text-white p-2.5 rounded-xl font-extrabold shadow-md group-hover:bg-brand-darkred transition-colors"
+            >
+              <i class="fa-solid fa-atom text-xl"></i>
+            </div>
+            <div>
+              <span
+                class="text-2xl font-black tracking-tight text-brand-red block leading-none"
+                >ROSSARI</span
+              >
+              <div class="flex items-center gap-1 mt-0.5">
+                <span
+                  class="text-[10px] font-bold tracking-widest text-brand-navy uppercase"
+                  >PROFESSIONAL</span
+                >
+              </div>
+            </div>
+          </a>
+
+          <!-- Navigation Menu -->
+          <nav
+            class="hidden lg:flex items-center space-x-6 text-xs font-bold tracking-wider uppercase text-gray-700"
+          >
+            <a href="index.html" class="hover:text-brand-red transition-colors"
+              >HOME</a
+            >
+
+            <div class="relative group cursor-pointer py-6">
+              <span
+                class="hover:text-brand-red transition-colors flex items-center gap-1"
+              >
+                KNOW ROSSARI
+                <i
+                  class="fa-solid fa-chevron-down text-[9px] text-gray-400 group-hover:rotate-180 transition-transform"
+                ></i>
+              </span>
+              <div
+                class="absolute top-full left-0 w-60 bg-white shadow-xl rounded-xl border border-gray-100 hidden group-hover:block overflow-hidden py-2 z-50"
+              >
+                <a
+                  href="#"
+                  class="block px-4 py-2 text-xs text-gray-700 hover:bg-red-50 hover:text-brand-red"
+                  >Our Story & Legacy</a
+                >
+                <a
+                  href="#"
+                  class="block px-4 py-2 text-xs text-gray-700 hover:bg-red-50 hover:text-brand-red"
+                  >Green Chemistry & Sustainability</a
+                >
+                <a
+                  href="#"
+                  class="block px-4 py-2 text-xs text-gray-700 hover:bg-red-50 hover:text-brand-red"
+                  >Buzil Rossari Partnership</a
+                >
+              </div>
+            </div>
+
+            <!-- MEGA MENU TRIGGER -->
+            <div class="static group py-6">
+              <a
+                href="#"
+                class="hover:text-brand-red transition-colors flex items-center gap-1"
+              >
+                PRODUCT SEGMENTS
+                <i
+                  class="fa-solid fa-chevron-down text-[9px] text-gray-400 group-hover:rotate-180 transition-transform"
+                ></i>
+              </a>
+
+              <!-- MEGA MENU CONTAINER -->
+              <div
+                class="absolute top-full left-0 w-full bg-white shadow-2xl border-t-2 border-brand-red hidden group-hover:block transition-all duration-300 z-50 p-8"
+              >
+                <div class="max-w-7xl mx-auto grid grid-cols-3 gap-8">
+                  <div class="space-y-4">
+                    <div
+                      class="bg-slate-50 p-4 rounded-xl border border-gray-100"
+                    >
+                      <h4 class="font-black text-brand-navy text-sm mb-2">
+                        <i
+                          class="fa-solid fa-spray-can-sparkles text-brand-red mr-1"
+                        ></i>
+                        Cleaning And Hygiene Solutions
+                      </h4>
+                      <div
+                        class="grid grid-cols-2 gap-1.5 text-[11px] text-gray-600 font-semibold"
+                      >
+                        <a
+                          href="cleaning-and-hygiene-solutions.html"
+                          class="hover:text-brand-red"
+                          >• ROSS Housekeeping</a
+                        >
+                        <a
+                          href="cleaning-and-hygiene-solutions.html"
+                          class="hover:text-brand-red"
+                          >• KICO Kitchen Care</a
+                        >
+                        <a
+                          href="cleaning-and-hygiene-solutions.html"
+                          class="hover:text-brand-red"
+                          >• OSMO Laundry</a
+                        >
+                        <a
+                          href="cleaning-and-hygiene-solutions.html"
+                          class="hover:text-brand-red"
+                          >• DR. NANOXA Infection</a
+                        >
+                      </div>
+                    </div>
+                    <div
+                      class="bg-slate-50 p-4 rounded-xl border border-gray-100"
+                    >
+                      <h4 class="font-black text-brand-navy text-sm mb-2">
+                        <i class="fa-solid fa-broom text-brand-red mr-1"></i>
+                        Mops, Tools & Equipment
+                      </h4>
+                      <div
+                        class="grid grid-cols-2 gap-1.5 text-[11px] text-gray-600 font-semibold"
+                      >
+                        <a
+                          href="mops-tools-equipment.html"
+                          class="hover:text-brand-red"
+                          >• Mop Buckets & Wringers</a
+                        >
+                        <a
+                          href="mops-tools-equipment.html"
+                          class="hover:text-brand-red"
+                          >• Floor Scrubbers</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="space-y-4">
+                    <div
+                      class="bg-slate-50 p-4 rounded-xl border border-gray-100"
+                    >
+                      <h4 class="font-black text-brand-navy text-sm mb-2">
+                        <i class="fa-solid fa-flask text-brand-red mr-1"></i>
+                        Specialty Chemicals
+                      </h4>
+                      <div
+                        class="grid grid-cols-1 gap-1.5 text-[11px] text-gray-600 font-semibold"
+                      >
+                        <a href="#" class="hover:text-brand-red"
+                          >• Performance Chemical Additives</a
+                        >
+                      </div>
+                    </div>
+                    <div
+                      class="bg-slate-50 p-4 rounded-xl border border-gray-100"
+                    >
+                      <h4 class="font-black text-brand-navy text-sm mb-2">
+                        <i class="fa-solid fa-wind text-brand-red mr-1"></i>
+                        Freshness, Hygiene, And Packaging
+                      </h4>
+                      <div
+                        class="grid grid-cols-1 gap-1.5 text-[11px] text-gray-600 font-semibold"
+                      >
+                        <a href="#" class="hover:text-brand-red"
+                          >• Automatic Air Care Systems</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="space-y-4">
+                    <div
+                      class="bg-slate-50 p-4 rounded-xl border border-gray-100"
+                    >
+                      <h4 class="font-black text-brand-navy text-sm mb-2">
+                        <i
+                          class="fa-solid fa-box-tissue text-brand-red mr-1"
+                        ></i>
+                        Aerosol, Disposable Products
+                      </h4>
+                      <div
+                        class="grid grid-cols-1 gap-1.5 text-[11px] text-gray-600 font-semibold"
+                      >
+                        <a
+                          href="aerosol-disposable-products.html"
+                          class="hover:text-brand-red"
+                          >• Airoseal Air Fresheners</a
+                        >
+                        <a
+                          href="aerosol-disposable-products.html"
+                          class="hover:text-brand-red"
+                          >• Green World B2B Tissues</a
+                        >
+                        <a
+                          href="aerosol-disposable-products.html"
+                          class="hover:text-brand-red"
+                          >• CONCORD Retail Tissues</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a
+              href="services.html"
+              class="hover:text-brand-red transition-colors"
+              >SERVICES</a
+            >
+            <a
+              href="private-label.html"
+              class="hover:text-brand-red transition-colors"
+              >PRIVATE LABEL EXPERTISE</a
+            >
+
+            <!-- Active Link -->
+            <a
+              href="careers.html"
+              class="text-brand-red border-b-2 border-brand-red pb-1"
+              >CAREERS</a
+            >
+            <a
+              href="contact.html"
+              class="hover:text-brand-red transition-colors"
+              >CONTACT US</a
+            >
+          </nav>
+
+          <div class="flex items-center space-x-3">
+            <a
+              href="#apply-form"
+              class="hidden sm:inline-flex items-center gap-2 bg-brand-red hover:bg-brand-darkred text-white text-xs font-bold px-5 py-2.5 rounded-full shadow-md transition-all"
+            >
+              <span>Apply Now</span>
+              <i class="fa-solid fa-arrow-down text-[10px]"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 3. PAGE HERO HEADER -->
+    <section
+      class="page-pattern text-white py-14 sm:py-20 relative overflow-hidden"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center space-y-4"
+      >
+        <span
+          class="bg-brand-red text-white font-extrabold text-xs px-3.5 py-1 rounded-full uppercase tracking-widest"
+        >
+          JOIN OUR TEAM
+        </span>
+        <h1 class="text-4xl sm:text-6xl font-black tracking-tight uppercase">
+          CAREERS @ RP
+        </h1>
+        <p
+          class="text-gray-300 text-sm sm:text-base max-w-2xl mx-auto font-normal"
+        >
+          Build a rewarding career in an innovative, supportive, and
+          growth-driven environment.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. TAB TOGGLE BUTTONS (MATCHING SCREENSHOT 1) -->
+    <section
+      class="py-8 bg-white border-b border-gray-200 sticky top-20 z-40 shadow-sm"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-center items-center space-x-4">
+          <button
+            id="tab-culture-btn"
+            onclick="switchTab('culture')"
+            class="tab-btn active px-8 py-3.5 rounded-full text-xs font-extrabold uppercase tracking-wider border border-brand-red transition-all"
+          >
+            About work culture
+          </button>
+          <button
+            id="tab-openings-btn"
+            onclick="switchTab('openings')"
+            class="tab-btn bg-slate-100 text-gray-700 px-8 py-3.5 rounded-full text-xs font-extrabold uppercase tracking-wider border border-gray-200 hover:border-brand-red transition-all"
+          >
+            Current openings
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. WORK CULTURE SECTION (SCREENSHOT 1 CONTENT) -->
+    <section id="culture-content" class="py-16 bg-white">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <!-- Subtitle -->
+        <div class="text-center space-y-2">
+          <h2 class="text-2xl sm:text-3xl font-black text-gray-900">
+            Your Partner For A Clean Future
+          </h2>
+          <div class="w-16 h-1 bg-brand-red mx-auto rounded-full"></div>
+        </div>
+
+        <!-- Intro text -->
+        <p
+          class="text-gray-700 text-sm sm:text-base leading-relaxed text-center max-w-4xl mx-auto"
+        >
+          At Rossari Professional, we believe our work culture is the
+          cornerstone of our success. It is more than just a job; it is a
+          collaborative journey where individual talent thrives within a
+          supportive and dynamic environment. We are committed to fostering a
+          workplace that values:
+        </p>
+
+        <!-- 5 Core Work Culture Pillars -->
+        <div class="space-y-6">
+          <!-- Pillar 1 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-2xl p-6 sm:p-8 hover:border-brand-red/50 hover:shadow-lg transition-all space-y-2"
+          >
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 rounded-xl bg-red-100 text-brand-red flex items-center justify-center font-bold text-lg shrink-0"
+              >
+                <i class="fa-solid fa-lightbulb"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-gray-900">
+                Innovation & Creativity
+              </h3>
+            </div>
+            <p class="text-xs sm:text-sm text-gray-600 leading-relaxed pl-13">
+              We encourage out-of-the-box thinking and embrace new ideas. Our
+              open communication channels and collaborative projects empower
+              every team member to share perspectives and drive innovation
+              across all levels. We celebrate successes, learn from failures,
+              and continuously strive for improvement.
+            </p>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-2xl p-6 sm:p-8 hover:border-brand-red/50 hover:shadow-lg transition-all space-y-2"
+          >
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 rounded-xl bg-brand-navy text-white flex items-center justify-center font-bold text-lg shrink-0"
+              >
+                <i class="fa-solid fa-chart-line"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-gray-900">
+                Growth & Development
+              </h3>
+            </div>
+            <p class="text-xs sm:text-sm text-gray-600 leading-relaxed pl-13">
+              We invest in our employees’ professional development through
+              comprehensive training programs, mentorship opportunities, and
+              clear career progression paths. We believe in nurturing talent and
+              providing the tools and resources necessary for personal and
+              professional growth. Your potential is our priority.
+            </p>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-2xl p-6 sm:p-8 hover:border-brand-red/50 hover:shadow-lg transition-all space-y-2"
+          >
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 rounded-xl bg-red-100 text-brand-red flex items-center justify-center font-bold text-lg shrink-0"
+              >
+                <i class="fa-solid fa-users"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-gray-900">
+                Teamwork & Collaboration
+              </h3>
+            </div>
+            <p class="text-xs sm:text-sm text-gray-600 leading-relaxed pl-13">
+              We operate as a cohesive unit, recognizing that collective effort
+              is key to achieving our shared goals. We foster a culture of
+              mutual respect, trust, and open communication where everyone feels
+              valued and empowered to contribute. Collaboration is not just
+              encouraged; it is essential to our success.
+            </p>
+          </div>
+
+          <!-- Pillar 4 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-2xl p-6 sm:p-8 hover:border-brand-red/50 hover:shadow-lg transition-all space-y-2"
+          >
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 rounded-xl bg-brand-navy text-white flex items-center justify-center font-bold text-lg shrink-0"
+              >
+                <i class="fa-solid fa-award"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-gray-900">
+                Recognition & Rewards
+              </h3>
+            </div>
+            <p class="text-xs sm:text-sm text-gray-600 leading-relaxed pl-13">
+              We believe in recognizing and rewarding hard work and dedication.
+              We celebrate achievements both big and small, ensuring that every
+              contribution is acknowledged and appreciated. Our compensation and
+              benefits packages are designed to be competitive and reflect our
+              commitment to valuing our employees.
+            </p>
+          </div>
+
+          <!-- Pillar 5 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-2xl p-6 sm:p-8 hover:border-brand-red/50 hover:shadow-lg transition-all space-y-2"
+          >
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 rounded-xl bg-red-100 text-brand-red flex items-center justify-center font-bold text-lg shrink-0"
+              >
+                <i class="fa-solid fa-heart-pulse"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-gray-900">
+                Work-Life Balance
+              </h3>
+            </div>
+            <p class="text-xs sm:text-sm text-gray-600 leading-relaxed pl-13">
+              We understand the importance of maintaining a healthy work-life
+              balance. We strive to create a supportive environment that
+              respects personal time and commitments, promoting well-being and
+              overall job satisfaction.
+            </p>
+          </div>
+        </div>
+
+        <!-- Join Callout -->
+        <div
+          class="bg-brand-navy text-white rounded-3xl p-8 sm:p-10 text-center space-y-4 shadow-xl"
+        >
+          <h3 class="text-xl sm:text-2xl font-black">
+            Join the Rossari Professional Team
+          </h3>
+          <p
+            class="text-gray-300 text-xs sm:text-sm leading-relaxed max-w-3xl mx-auto"
+          >
+            Are you a passionate and driven individual seeking a rewarding
+            career in a dynamic and supportive environment? If so, we encourage
+            you to explore our job application section below and discover the
+            exciting opportunities available at Rossari Professional.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CURRENT OPENINGS SECTION (SHOWN WHEN TOGGLED) -->
+    <section id="openings-content" class="py-16 bg-white hidden">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="text-center space-y-2">
+          <h2 class="text-2xl sm:text-3xl font-black text-gray-900">
+            Current Job Openings
+          </h2>
+          <p class="text-xs text-gray-500">
+            Explore active roles across sales, chemical formulation, R&D, and
+            operations.
+          </p>
+          <div class="w-16 h-1 bg-brand-red mx-auto rounded-full"></div>
+        </div>
+
+        <div class="space-y-4">
+          <!-- Opening 1 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-2xl p-6 flex flex-col sm:flex-row justify-between sm:items-center gap-4 hover:border-brand-red transition-all"
+          >
+            <div>
+              <span
+                class="text-[10px] bg-red-50 text-brand-red font-extrabold px-2.5 py-0.5 rounded uppercase"
+                >Full Time</span
+              >
+              <h3 class="text-base font-extrabold text-gray-900 mt-1">
+                Area Sales Manager - Institutional Hygiene
+              </h3>
+              <p class="text-xs text-gray-500">
+                Mumbai / Delhi NCR • 4-6 Years Exp.
+              </p>
+            </div>
+            <a
+              href="#apply-form"
+              class="bg-brand-red text-white text-xs font-bold px-6 py-2.5 rounded-full hover:bg-brand-darkred transition-colors text-center shrink-0"
+            >
+              Apply Now
+            </a>
+          </div>
+
+          <!-- Opening 2 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-2xl p-6 flex flex-col sm:flex-row justify-between sm:items-center gap-4 hover:border-brand-red transition-all"
+          >
+            <div>
+              <span
+                class="text-[10px] bg-blue-50 text-brand-navy font-extrabold px-2.5 py-0.5 rounded uppercase"
+                >R&D / Technical</span
+              >
+              <h3 class="text-base font-extrabold text-gray-900 mt-1">
+                Senior Formulation Chemist - Specialty Disinfectants
+              </h3>
+              <p class="text-xs text-gray-500">
+                R&D Center, Mumbai • 5+ Years Exp.
+              </p>
+            </div>
+            <a
+              href="#apply-form"
+              class="bg-brand-red text-white text-xs font-bold px-6 py-2.5 rounded-full hover:bg-brand-darkred transition-colors text-center shrink-0"
+            >
+              Apply Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. APPLICATION FORM SECTION (EXACTLY MATCHING SCREENSHOT 2) -->
+    <section id="apply-form" class="py-16 bg-slate-50 border-t border-gray-200">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="bg-white border border-gray-200 rounded-3xl p-8 sm:p-12 shadow-xl space-y-8"
+        >
+          <!-- Section Title from Screenshot 2 -->
+          <div class="text-center space-y-2">
+            <h2 class="text-2xl sm:text-3xl font-black text-gray-900">
+              Building the Future Together: People First
+            </h2>
+            <p class="text-xs text-gray-500">
+              Submit your application and resume to join the Rossari team.
+            </p>
+            <div class="w-12 h-1 bg-brand-red mx-auto rounded-full"></div>
+          </div>
+
+          <!-- Application Form -->
+          <form
+            action="#"
+            method="post"
+            enctype="multipart/form-data"
+            class="space-y-6"
+          >
+            <!-- NAME * -->
+            <div>
+              <label
+                class="block text-xs font-extrabold text-gray-800 uppercase tracking-wider mb-2"
+              >
+                NAME <span class="text-brand-red">*</span>
+              </label>
+              <input
+                type="text"
+                name="your-name"
+                placeholder="yourname"
+                required
+                class="w-full bg-slate-50 border border-gray-300 rounded-xl px-4 py-3.5 text-xs text-gray-800 focus:border-brand-red focus:bg-white focus:outline-none transition-colors"
+              />
+            </div>
+
+            <!-- EMAIL * -->
+            <div>
+              <label
+                class="block text-xs font-extrabold text-gray-800 uppercase tracking-wider mb-2"
+              >
+                EMAIL <span class="text-brand-red">*</span>
+              </label>
+              <input
+                type="email"
+                name="your-email"
+                required
+                class="w-full bg-slate-50 border border-gray-300 rounded-xl px-4 py-3.5 text-xs text-gray-800 focus:border-brand-red focus:bg-white focus:outline-none transition-colors"
+              />
+            </div>
+
+            <!-- PHONE NUMBER -->
+            <div>
+              <label
+                class="block text-xs font-extrabold text-gray-800 uppercase tracking-wider mb-2"
+              >
+                PHONE NUMBER
+              </label>
+              <input
+                type="tel"
+                name="your-phone"
+                class="w-full bg-slate-50 border border-gray-300 rounded-xl px-4 py-3.5 text-xs text-gray-800 focus:border-brand-red focus:bg-white focus:outline-none transition-colors"
+              />
+            </div>
+
+            <!-- SUBJECT * -->
+            <div>
+              <label
+                class="block text-xs font-extrabold text-gray-800 uppercase tracking-wider mb-2"
+              >
+                SUBJECT <span class="text-brand-red">*</span>
+              </label>
+              <input
+                type="text"
+                name="your-subject"
+                required
+                placeholder="Position applied for..."
+                class="w-full bg-slate-50 border border-gray-300 rounded-xl px-4 py-3.5 text-xs text-gray-800 focus:border-brand-red focus:bg-white focus:outline-none transition-colors"
+              />
+            </div>
+
+            <!-- MESSAGE * -->
+            <div>
+              <label
+                class="block text-xs font-extrabold text-gray-800 uppercase tracking-wider mb-2"
+              >
+                MESSAGE <span class="text-brand-red">*</span>
+              </label>
+              <textarea
+                name="your-message"
+                rows="5"
+                required
+                placeholder="Tell us about your background and experience..."
+                class="w-full bg-slate-50 border border-gray-300 rounded-xl px-4 py-3.5 text-xs text-gray-800 focus:border-brand-red focus:bg-white focus:outline-none transition-colors"
+              ></textarea>
+            </div>
+
+            <!-- Upload Your Resume (Drag & Drop matching Screenshot 2) -->
+            <div>
+              <label
+                class="block text-xs font-extrabold text-gray-800 uppercase tracking-wider mb-2"
+              >
+                Upload Your Resume
+              </label>
+              <div
+                class="relative border-2 border-dashed border-gray-300 rounded-2xl p-8 text-center bg-slate-50 hover:bg-slate-100 transition-colors cursor-pointer group"
+              >
+                <input
+                  type="file"
+                  name="resume"
+                  accept=".pdf,.doc,.docx"
+                  class="absolute inset-0 w-full h-full opacity-0 cursor-pointer z-10"
+                  id="fileInput"
+                  onchange="updateFileName(this)"
+                />
+                <div class="space-y-3 pointer-events-none">
+                  <div
+                    class="w-12 h-12 rounded-xl bg-white border border-gray-200 text-gray-400 mx-auto flex items-center justify-center text-xl group-hover:text-brand-red transition-colors"
+                  >
+                    <i class="fa-solid fa-box-archive"></i>
+                  </div>
+                  <p id="file-label" class="text-xs text-gray-500 font-medium">
+                    Click or drag a file to this area to upload.
+                  </p>
+                  <span class="text-[10px] text-gray-400 block"
+                    >Supports PDF, DOC, DOCX (Max 5MB)</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="pt-2">
+              <button
+                type="submit"
+                class="bg-brand-red hover:bg-brand-darkred text-white font-extrabold px-10 py-3.5 rounded-full shadow-lg transition-all uppercase text-xs tracking-widest"
+              >
+                Submit
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FOOTER -->
+    <footer class="bg-brand-red text-white border-t border-brand-darkred">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div class="space-y-3">
+            <h3
+              class="text-xs font-black uppercase tracking-wider border-b border-white/20 pb-2"
+            >
+              CONTACT US
+            </h3>
+            <p class="text-xs text-red-100">
+              <i class="fa-solid fa-phone mr-2"></i> +91-22-6123 3800
+            </p>
+            <p class="text-xs text-red-100">
+              <i class="fa-solid fa-envelope mr-2"></i> info@rossari.com
+            </p>
+          </div>
+
+          <div class="space-y-3">
+            <h3
+              class="text-xs font-black uppercase tracking-wider border-b border-white/20 pb-2"
+            >
+              OFFICE
+            </h3>
+            <p class="text-xs text-red-100 leading-relaxed">
+              Rossari House, Golden Oak, LBS Marg, Vikhroli (West), Mumbai -
+              400079, Maharashtra, India.
+            </p>
+          </div>
+
+          <div class="space-y-3">
+            <h3
+              class="text-xs font-black uppercase tracking-wider border-b border-white/20 pb-2"
+            >
+              IMPORTANT LINKS
+            </h3>
+            <div class="grid grid-cols-2 gap-1 text-[11px] text-red-100">
+              <a href="index.html" class="hover:underline">• Home</a>
+              <a href="services.html" class="hover:underline">• Services</a>
+              <a href="private-label.html" class="hover:underline"
+                >• Private Label</a
+              >
+              <a href="careers.html" class="hover:underline">• Careers</a>
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <h3
+              class="text-xs font-black uppercase tracking-wider border-b border-white/20 pb-2"
+            >
+              ROSSARI BIOTECH
+            </h3>
+            <div class="bg-white text-brand-navy p-3 rounded-xl text-center">
+              <span class="text-xl font-black text-brand-red tracking-tight"
+                >ROSSARI</span
+              >
+              <p
+                class="text-[8px] text-gray-500 font-bold uppercase tracking-widest"
+              >
+                MAKING YOU MORE COMPETITIVE
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="bg-brand-darkred text-red-200 text-xs py-3 text-center border-t border-white/10"
+      >
+        Copyrights Under @ Rossari Professional. All Rights Reserved.
+      </div>
+    </footer>
+
+    <!-- Interactive Tabs & File Input Scripts -->
+    <script>
+      function switchTab(tab) {
+        const cultureBtn = document.getElementById("tab-culture-btn");
+        const openingsBtn = document.getElementById("tab-openings-btn");
+        const cultureContent = document.getElementById("culture-content");
+        const openingsContent = document.getElementById("openings-content");
+
+        if (tab === "culture") {
+          cultureBtn.classList.add("active", "bg-brand-red", "text-white");
+          cultureBtn.classList.remove("bg-slate-100", "text-gray-700");
+          openingsBtn.classList.remove("active", "bg-brand-red", "text-white");
+          openingsBtn.classList.add("bg-slate-100", "text-gray-700");
+          cultureContent.classList.remove("hidden");
+          openingsContent.classList.add("hidden");
+        } else {
+          openingsBtn.classList.add("active", "bg-brand-red", "text-white");
+          openingsBtn.classList.remove("bg-slate-100", "text-gray-700");
+          cultureBtn.classList.remove("active", "bg-brand-red", "text-white");
+          cultureBtn.classList.add("bg-slate-100", "text-gray-700");
+          openingsContent.classList.remove("hidden");
+          cultureContent.classList.add("hidden");
+        }
+      }
+
+      function updateFileName(input) {
+        const label = document.getElementById("file-label");
+        if (input.files && input.files[0]) {
+          label.textContent = "Selected file: " + input.files[0].name;
+          label.classList.add("text-brand-red", "font-bold");
+        }
+      }
+    </script>
+  </body>
+</html>

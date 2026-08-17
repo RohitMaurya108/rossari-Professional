@@ -1,0 +1,1251 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Rossari Professional | Premier Institutional Cleaning & Disinfection
+      Solutions
+    </title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome 6 CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                red: "#C8102E",
+                darkred: "#9B0B21",
+                navy: "#0B1B3D",
+                darknavy: "#060E21",
+                orange: "#E65100",
+                kico: "#E59B00",
+                osmo: "#00A8E8",
+                airoseal: "#6B21A8",
+              },
+            },
+            fontFamily: {
+              sans: ["Plus Jakarta Sans", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .hero-pattern {
+        background-color: #0b1b3d;
+        background-image:
+          radial-gradient(#c8102e 0.75px, transparent 0.75px),
+          radial-gradient(#c8102e 0.75px, #0b1b3d 0.75px);
+        background-size: 28px 28px;
+        background-position:
+          0 0,
+          14px 14px;
+      }
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+    </style>
+  </head>
+  <body
+    class="font-sans text-gray-800 bg-slate-50 flex flex-col min-h-screen antialiased selection:bg-brand-red selection:text-white"
+  >
+    <!-- 1. TOP ANNOUNCEMENT BAR -->
+    <div
+      class="bg-brand-darknavy text-gray-300 text-xs py-2.5 px-4 border-b border-slate-800"
+    >
+      <div
+        class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-3"
+      >
+        <div class="flex items-center space-x-6">
+          <a
+            href="tel:+912261233800"
+            class="hover:text-white transition-colors flex items-center gap-2"
+          >
+            <i class="fa-solid fa-phone text-brand-red"></i> +91-22-6123 3800
+          </a>
+          <a
+            href="mailto:info@rossari.com"
+            class="hover:text-white transition-colors flex items-center gap-2 hidden sm:flex"
+          >
+            <i class="fa-solid fa-envelope text-brand-red"></i> info@rossari.com
+          </a>
+          <span class="text-gray-400 hidden lg:inline">
+            <i class="fa-solid fa-clock text-brand-red mr-1"></i> Mon - Fri:
+            9:00 AM - 6:00 PM IST
+          </span>
+        </div>
+        <div class="flex items-center space-x-4 text-xs">
+          <span class="text-gray-400 hidden sm:inline"
+            ><i class="fa-solid fa-location-dot text-brand-red mr-1"></i>
+            Vikhroli (W), Mumbai</span
+          >
+          <span class="text-gray-700">|</span>
+          <div class="flex space-x-3 text-sm">
+            <a href="#" class="hover:text-brand-red transition-colors"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="#" class="hover:text-brand-red transition-colors"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+            <a href="#" class="hover:text-brand-red transition-colors"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. NAVIGATION HEADER WITH MEGA MENU -->
+    <header
+      class="bg-white sticky top-0 z-50 shadow-md border-b border-gray-100"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <!-- Logo -->
+          <a href="index.html" class="flex items-center gap-3 group">
+            <div
+              class="bg-brand-red text-white p-2.5 rounded-xl font-extrabold shadow-md group-hover:bg-brand-darkred transition-colors"
+            >
+              <i class="fa-solid fa-atom text-xl"></i>
+            </div>
+            <div>
+              <img src="https://rossariprofessional.com/wp-content/uploads/2026/05/Rossari-professional-logo.png" alt="Rossari Professional Logo" class="h-8 sm:h-10" />
+              </div>
+            </div>
+          </a>
+
+          <!-- Desktop Navigation Menu -->
+          <nav
+            class="hidden lg:flex items-center space-x-6 text-xs font-bold tracking-wider uppercase text-gray-700"
+          >
+            <a
+              href="index.html"
+              class="text-brand-red border-b-2 border-brand-red pb-1"
+              >HOME</a
+            >
+
+            <!-- Know Rossari Dropdown -->
+            <div class="relative group cursor-pointer py-6">
+              <span
+                class="hover:text-brand-red transition-colors flex items-center gap-1"
+              ><a href="about-us">
+                KNOW ROSSARI</a>
+                <i
+                  class="fa-solid fa-chevron-down text-[9px] text-gray-400 group-hover:rotate-180 transition-transform"
+                ></i>
+              </span>
+              <div
+                class="absolute top-full left-0 w-60 bg-white shadow-xl rounded-xl border border-gray-100 hidden group-hover:block overflow-hidden py-2 z-50"
+              >
+                <a
+                  href="https://rossariprofessional.com/our-story/"
+                  class="block px-4 py-2 text-xs text-gray-700 hover:bg-red-50 hover:text-brand-red"
+                  >Our Story & Legacy</a
+                >
+                <a
+                  href="https://rossariprofessional.com/approach/"
+                  class="block px-4 py-2 text-xs text-gray-700 hover:bg-red-50 hover:text-brand-red"
+                  >Approach</a
+                >
+               
+              </div>
+            </div>
+
+            <!-- MEGA MENU TRIGGER -->
+            <div class="static group py-6">
+              <a
+                href="https://rossariprofessional.com/products/"
+                class="hover:text-brand-red transition-colors flex items-center gap-1"
+              >
+                PRODUCT SEGMENTS
+                <i
+                  class="fa-solid fa-chevron-down text-[9px] text-gray-400 group-hover:rotate-180 transition-transform"
+                ></i>
+              </a>
+
+              <!-- MEGA MENU CONTAINER -->
+              <div
+                class="absolute top-full left-0 w-full bg-white shadow-2xl border-t-2 border-brand-red hidden group-hover:block transition-all duration-300 z-50 p-8"
+              >
+                <div class="max-w-7xl mx-auto grid grid-cols-3 gap-8">
+                  <!-- Column 1 -->
+                  <div class="space-y-4">
+                    <div
+                      class="bg-slate-50 p-4 rounded-xl border border-gray-100 hover:border-brand-red/40 transition-all"
+                    >
+                      <h4
+                        class="font-black text-brand-navy text-sm mb-2 flex items-center gap-2"
+                      >
+                        <i
+                          class="fa-solid fa-spray-can-sparkles text-brand-red"
+                        ></i><a href="https://rossariprofessional.com/cleaning-and-hygiene-solutions/">
+                        Cleaning And Hygiene Solutions</a>
+                      </h4>
+                      <div
+                        class="grid grid-cols-2 gap-1.5 text-[11px] text-gray-600 font-semibold"
+                      >
+                        <a
+                          href="https://rossariprofessional.com/cleaning-and-hygiene-solutions/ross-housekeeping/"
+                          class="hover:text-brand-red"
+                          >• ROSS Housekeeping</a
+                        >
+                        <a
+                          href="cleaning-and-hygiene-solutions.html"
+                          class="hover:text-brand-red"
+                          >• KICO Kitchen Care</a
+                        >
+                        <a
+                          href="cleaning-and-hygiene-solutions.html"
+                          class="hover:text-brand-red"
+                          >• OSMO Laundry</a
+                        >
+                        <a
+                          href="cleaning-and-hygiene-solutions.html"
+                          class="hover:text-brand-red"
+                          >• DR. NANOXA Infection</a
+                        >
+                        <a
+                          href="cleaning-and-hygiene-solutions.html"
+                          class="hover:text-brand-red"
+                          >• FABEL F&B Series</a
+                        >
+                        <a
+                          href="cleaning-and-hygiene-solutions.html"
+                          class="hover:text-brand-red"
+                          >• GEL SERIES</a
+                        >
+                        <a
+                          href="cleaning-and-hygiene-solutions.html"
+                          class="hover:text-brand-red"
+                          >• PRO CLEAR Line</a
+                        >
+                        <a
+                          href="cleaning-and-hygiene-solutions.html"
+                          class="hover:text-brand-red"
+                          >• Planta Eco Line</a
+                        >
+                        <a
+                          href="cleaning-and-hygiene-solutions.html"
+                          class="hover:text-brand-red col-span-2"
+                          >• naturesani Waterless Urinals</a
+                        >
+                      </div>
+                    </div>
+
+                    <div
+                      class="bg-slate-50 p-4 rounded-xl border border-gray-100 hover:border-brand-red/40 transition-all"
+                    >
+                      <h4
+                        class="font-black text-brand-navy text-sm mb-2 flex items-center gap-2"
+                      >
+                        <i class="fa-solid fa-broom text-brand-red"></i> <a href="https://rossariprofessional.com/mops-tools-equipment/">Mops,
+                        Tools & Equipment
+                      </h4>
+                      <div
+                        class="grid grid-cols-2 gap-1.5 text-[11px] text-gray-600 font-semibold"
+                      >
+                        <a
+                          href="mops-tools-equipment.html"
+                          class="hover:text-brand-red"
+                          >• Mop Buckets & Wringers</a
+                        >
+                        <a
+                          href="mops-tools-equipment.html"
+                          class="hover:text-brand-red"
+                          >• Microfiber Flat Mops</a
+                        >
+                        <a
+                          href="mops-tools-equipment.html"
+                          class="hover:text-brand-red"
+                          >• Squeegees & Dustpans</a
+                        >
+                        <a
+                          href="mops-tools-equipment.html"
+                          class="hover:text-brand-red"
+                          >• Janitorial Carts</a
+                        >
+                        <a
+                          href="mops-tools-equipment.html"
+                          class="hover:text-brand-red"
+                          >• Floor Scrubbers</a
+                        >
+                        <a
+                          href="mops-tools-equipment.html"
+                          class="hover:text-brand-red"
+                          >• Wet & Dry Vacuums</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Column 2 -->
+                  <div class="space-y-4">
+                    <div
+                      class="bg-slate-50 p-4 rounded-xl border border-gray-100 hover:border-brand-red/40 transition-all"
+                    >
+                      <h4
+                        class="font-black text-brand-navy text-sm mb-2 flex items-center gap-2"
+                      >
+                        <i class="fa-solid fa-flask text-brand-red"></i><a href="https://rossariprofessional.com/specialty-chemicals/">Specialty Chemicals</a>
+                      </h4>
+                      <div
+                        class="grid grid-cols-1 gap-1.5 text-[11px] text-gray-600 font-semibold"
+                      >
+                        <a href="#" class="hover:text-brand-red"
+                          >• Performance Enhancing Chemical Additives</a
+                        >
+                        <a href="#" class="hover:text-brand-red"
+                          >• Active Enzyme Catalysts & Polymers</a
+                        >
+                        <a href="#" class="hover:text-brand-red"
+                          >• Custom Synthesis & Surfactant Blends</a
+                        >
+                      </div>
+                    </div>
+
+                    <div
+                      class="bg-slate-50 p-4 rounded-xl border border-gray-100 hover:border-brand-red/40 transition-all"
+                    >
+                      <h4
+                        class="font-black text-brand-navy text-sm mb-2 flex items-center gap-2"
+                      >
+                        <i class="fa-solid fa-wind text-brand-red"></i><a href="https://rossariprofessional.com/freshness-hygiene-and-packaging/">Freshness, Hygiene, And Packaging</a>
+                      </h4>
+                      <div
+                        class="grid grid-cols-1 gap-1.5 text-[11px] text-gray-600 font-semibold"
+                      >
+                        <a href="#" class="hover:text-brand-red"
+                          >• Automatic Air Care Systems</a
+                        >
+                        <a href="#" class="hover:text-brand-red"
+                          >• Commercial Odour Management</a
+                        >
+                        <a href="#" class="hover:text-brand-red"
+                          >• Hygiene Foils & Tissue Packaging Wraps</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Column 3 -->
+                  <div class="space-y-4">
+                    <div
+                      class="bg-slate-50 p-4 rounded-xl border border-gray-100 hover:border-brand-red/40 transition-all"
+                    >
+                      <h4
+                        class="font-black text-brand-navy text-sm mb-2 flex items-center gap-2"
+                      >
+                        <i class="fa-solid fa-box-tissue text-brand-red"></i><a href="https://rossariprofessional.com/aerosol-disposable-products/">
+                        Aerosol, Disposable Products</a>
+                      </h4>
+                      <div
+                        class="grid grid-cols-1 gap-1.5 text-[11px] text-gray-600 font-semibold"
+                      >
+                        <a
+                          href="https://rossariprofessional.com/aerosol-disposable-products/airoseal-air-freshener-aerosol-refills/"
+                          class="hover:text-brand-red"
+                          >• Airoseal Air Freshener Aerosol Refills</a
+                        >
+                        <a
+                          href="aerosol-disposable-products.html"
+                          class="hover:text-brand-red"
+                          >• Green World B2B Recycled Tissues</a
+                        >
+                        <a
+                          href="aerosol-disposable-products.html"
+                          class="hover:text-brand-red"
+                          >• CONCORD Premium Virgin Fibre Tissues</a
+                        >
+                      </div>
+                    </div>
+
+                    <div
+                      class="bg-slate-50 p-4 rounded-xl border border-gray-100 hover:border-brand-red/40 transition-all"
+                    >
+                      <h4
+                        class="font-black text-brand-navy text-sm mb-2 flex items-center gap-2"
+                      >
+                        <i class="fa-solid fa-hospital-user text-brand-red"></i><a href="https://rossariprofessional.com/clinical-and-surgical-disinfection/">
+                        Clinical And Surgical Disinfection</a>
+                      </h4>
+                      <div
+                        class="grid grid-cols-1 gap-1.5 text-[11px] text-gray-600 font-semibold"
+                      >
+                        <a href="#" class="hover:text-brand-red"
+                          >• Dr. Nanoxa OT Surface Disinfectants</a
+                        >
+                        <a href="#" class="hover:text-brand-red"
+                          >• Optus Surgical Consumables</a
+                        >
+                        <a href="#" class="hover:text-brand-red"
+                          >• Alcoholic Hand Rubs & Fogging Solutions</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a
+              href="https://rossariprofessional.com/service-provision/"
+              class="hover:text-brand-red transition-colors"
+              >SERVICES</a
+            >
+            <a
+              href="https://rossariprofessional.com/private-label/"
+              class="hover:text-brand-red transition-colors"
+              >PRIVATE LABEL EXPERTISE</a
+            >
+            <a href="https://rossariprofessional.com/careers/" class="hover:text-brand-red transition-colors"
+              >CAREERS</a
+            >
+            <a href="https://rossariprofessional.com/contact/" class="hover:text-brand-red transition-colors"
+              >CONTACT US</a
+            >
+          </nav>
+
+          <div class="flex items-center space-x-3">
+            <a
+              href="#contact"
+              class="hidden sm:inline-flex items-center gap-2 bg-brand-red hover:bg-brand-darkred text-white text-xs font-bold px-5 py-2.5 rounded-full shadow-md transition-all"
+            >
+              <span>Get Quote</span>
+              <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 3. HERO SHOWCASE SECTION -->
+    <section
+      class="relative hero-pattern text-white min-h-[580px] flex items-center overflow-hidden py-16 lg:py-20"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+            <div
+              class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md text-red-300 border border-white/20 px-4 py-1.5 rounded-full text-xs font-bold tracking-wider uppercase"
+            >
+              <i class="fa-solid fa-leaf text-emerald-400"></i> Green Chemistry
+              & German Formulations
+            </div>
+
+            <h1
+              class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight"
+            >
+              Sustainable, <br class="hidden sm:inline" />
+              <span
+                class="text-transparent bg-clip-text bg-gradient-to-r from-red-400 via-red-300 to-white"
+                >Value-Preserving</span
+              >
+              Cleaning
+            </h1>
+
+            <p
+              class="text-gray-300 text-base sm:text-lg max-w-2xl font-normal leading-relaxed"
+            >
+              India’s leading manufacturer of high-performance cleaning,
+              hygiene, and clinical disinfection solutions. Tailored
+              specifically for hospitality, healthcare, laundry, and
+              institutional environments.
+            </p>
+
+            <div
+              class="flex flex-wrap justify-center lg:justify-start gap-4 pt-4"
+            >
+              <a
+                href="#segments"
+                class="bg-brand-red hover:bg-brand-darkred text-white font-bold px-8 py-4 rounded-xl shadow-xl transition-all flex items-center gap-3"
+              >
+                <span>Explore Product Segments</span>
+                <i class="fa-solid fa-chevron-right text-xs"></i>
+              </a>
+              <a
+                href="#contact"
+                class="bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold px-8 py-4 rounded-xl backdrop-blur-md transition-all flex items-center gap-2"
+              >
+                <i class="fa-solid fa-clipboard-check text-brand-red"></i>
+                Request Chemical Audit
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Feature Circle Graphic -->
+          <div class="lg:col-span-5 flex justify-center">
+            <div
+              class="relative w-72 h-72 sm:w-96 sm:h-96 rounded-full border-4 border-dashed border-brand-red/50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xl shadow-2xl hover:scale-105 transition-transform"
+            >
+              <div
+                class="w-full h-full rounded-full border-2 border-brand-red flex flex-col items-center justify-center text-center p-6 bg-gradient-to-b from-brand-navy to-slate-900"
+              >
+                <i
+                  class="fa-solid fa-shield-virus text-brand-red text-4xl mb-3"
+                ></i>
+                <h3 class="text-white font-black text-xl leading-snug">
+                  Sustainable, Value-Preserving Cleaning
+                </h3>
+                <div class="w-8 h-1 bg-brand-red my-3 rounded-full"></div>
+                <span class="text-xs text-gray-400 font-semibold"
+                  >Rossari Certified Hygiene</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. STATS BAR -->
+    <section class="bg-white py-10 border-b border-gray-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x-0 sm:divide-x divide-gray-100"
+        >
+          <div class="p-2">
+            <div class="text-3xl sm:text-4xl font-extrabold text-brand-navy">
+              3,000+
+            </div>
+            <div
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mt-1"
+            >
+              Institutional Clients
+            </div>
+          </div>
+          <div class="p-2">
+            <div class="text-3xl sm:text-4xl font-extrabold text-brand-red">
+              332,000+
+            </div>
+            <div
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mt-1"
+            >
+              MTPA Manufacturing Capacity
+            </div>
+          </div>
+          <div class="p-2">
+            <div class="text-3xl sm:text-4xl font-extrabold text-brand-navy">
+              7
+            </div>
+            <div
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mt-1"
+            >
+              State-of-the-art R&D Facilities
+            </div>
+          </div>
+          <div class="p-2">
+            <div class="text-3xl sm:text-4xl font-extrabold text-emerald-600">
+              40+ Yrs
+            </div>
+            <div
+              class="text-xs font-semibold text-gray-500 uppercase tracking-wider mt-1"
+            >
+              Specialty Chemistry Expertise
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ABOUT US SECTION -->
+    <section id="about" class="py-20 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-5">
+            <div
+              class="bg-gradient-to-tr from-brand-red to-brand-navy rounded-3xl p-1.5 shadow-2xl"
+            >
+              <div class="bg-white rounded-2xl p-8 space-y-6">
+                <div
+                  class="w-14 h-14 bg-red-100 text-brand-red rounded-2xl flex items-center justify-center text-2xl font-bold"
+                >
+                  <i class="fa-solid fa-flask-glass"></i>
+                </div>
+                <h3 class="text-2xl font-black text-brand-navy">
+                  Pioneering Infection Prevention & Hygiene
+                </h3>
+                <p class="text-sm text-gray-600 leading-relaxed">
+                  Rossari Professional combines eco-friendly innovations with
+                  precision dosage systems, protecting people and institutions
+                  across Asia and global markets.
+                </p>
+                <div class="space-y-3 pt-2 text-xs font-bold text-gray-800">
+                  <div class="flex items-center gap-3">
+                    <i
+                      class="fa-solid fa-circle-check text-emerald-500 text-base"
+                    ></i>
+                    Hospitality, Kitchen & HK Solutions
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <i
+                      class="fa-solid fa-circle-check text-emerald-500 text-base"
+                    ></i>
+                    Medical-Grade Disinfectants
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <i
+                      class="fa-solid fa-circle-check text-emerald-500 text-base"
+                    ></i>
+                    Eco-Certified High Concentration Formulations
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-6">
+            <span
+              class="text-brand-red font-extrabold text-xs uppercase tracking-widest bg-red-100 px-3 py-1 rounded-full"
+              >KNOW ROSSARI PROFESSIONAL</span
+            >
+            <h2
+              class="text-3xl sm:text-4xl font-extrabold text-gray-900 leading-tight"
+            >
+              Your Premier Destination for Professional Cleaning Solutions
+            </h2>
+            <p class="text-gray-600 text-base leading-relaxed">
+              At Rossari Professional, we are proud to be at the forefront of
+              the cleaning industry, offering an extensive selection of
+              top-notch products tailored to meet the diverse needs of various
+              sectors. Our passion for quality and performance is evident in
+              everything we provide, serving customers ranging from the
+              hospitality sector to healthcare professionals.
+            </p>
+            <a
+              href="cleaning-and-hygiene-solutions.html"
+              class="inline-flex items-center gap-2 bg-brand-red hover:bg-brand-darkred text-white font-bold px-8 py-3.5 rounded-full shadow-md transition-all"
+            >
+              LEARN MORE <i class="fa-solid fa-chevron-right text-xs"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CORE PRODUCT SEGMENTS SHOWCASE -->
+    <section id="segments" class="py-20 bg-white border-t border-gray-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+          <span
+            class="text-brand-red font-extrabold text-xs uppercase tracking-widest bg-red-50 px-3 py-1 rounded-full border border-red-100"
+            >VERSATILE RANGE</span
+          >
+          <h2
+            class="text-3xl sm:text-4xl font-black text-gray-900 tracking-tight"
+          >
+            Core Product Segments
+          </h2>
+          <p class="text-gray-500 text-sm">
+            Targeted formulations engineered for maximum efficiency, eco-safety,
+            and performance.
+          </p>
+          <div class="w-16 h-1 bg-brand-red mx-auto rounded-full"></div>
+        </div>
+
+        <!-- 6 Segments Grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Card 1 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-3xl p-8 hover:shadow-xl hover:border-brand-red/50 transition-all flex flex-col justify-between group"
+          >
+            <div>
+              <div
+                class="w-14 h-14 rounded-2xl bg-brand-red text-white flex items-center justify-center text-2xl font-bold shadow-lg mb-6 group-hover:scale-110 transition-transform"
+              >
+                <i class="fa-solid fa-spray-can-sparkles"></i>
+              </div>
+              <h3
+                class="text-xl font-black text-gray-900 group-hover:text-brand-red transition-colors mb-2"
+              >
+                Cleaning & Hygiene Solutions
+              </h3>
+              <p class="text-gray-600 text-xs leading-relaxed mb-4">
+                Complete housekeeping (HK), kitchen care, laundry, restroom
+                hygiene, and stone care solutions for commercial facilities.
+              </p>
+              <div
+                class="bg-white p-3 rounded-xl border border-gray-100 text-[11px] text-gray-600 font-bold space-y-1 mb-6"
+              >
+                <div>• ROSS • KICO • OSMO • DR. NANOXA</div>
+                <div>• FABEL • GEL • PRO CLEAR • Planta</div>
+              </div>
+            </div>
+            <a
+              href="cleaning-and-hygiene-solutions.html"
+              class="text-xs font-bold text-brand-red flex items-center gap-1"
+              >Explore Range <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-3xl p-8 hover:shadow-xl hover:border-brand-red/50 transition-all flex flex-col justify-between group"
+          >
+            <div>
+              <div
+                class="w-14 h-14 rounded-2xl bg-brand-navy text-white flex items-center justify-center text-2xl font-bold shadow-lg mb-6 group-hover:scale-110 transition-transform"
+              >
+                <i class="fa-solid fa-flask-vial"></i>
+              </div>
+              <h3
+                class="text-xl font-black text-gray-900 group-hover:text-brand-red transition-colors mb-2"
+              >
+                Specialty Chemicals
+              </h3>
+              <p class="text-gray-600 text-xs leading-relaxed mb-4">
+                High-purity chemical additives, active polymers, enzymes, and
+                custom synthesis formulations for industrial applications.
+              </p>
+              <div
+                class="bg-white p-3 rounded-xl border border-gray-100 text-[11px] text-gray-600 font-bold space-y-1 mb-6"
+              >
+                <div>• Performance Enhancers • Polymers</div>
+                <div>• Custom Surfactant Blends</div>
+              </div>
+            </div>
+            <a
+              href="#contact"
+              class="text-xs font-bold text-brand-red flex items-center gap-1"
+              >Explore Range <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-3xl p-8 hover:shadow-xl hover:border-brand-red/50 transition-all flex flex-col justify-between group"
+          >
+            <div>
+              <div
+                class="w-14 h-14 rounded-2xl bg-brand-red text-white flex items-center justify-center text-2xl font-bold shadow-lg mb-6 group-hover:scale-110 transition-transform"
+              >
+                <i class="fa-solid fa-box-tissue"></i>
+              </div>
+              <h3
+                class="text-xl font-black text-gray-900 group-hover:text-brand-red transition-colors mb-2"
+              >
+                Aerosol & Disposable Products
+              </h3>
+              <p class="text-gray-600 text-xs leading-relaxed mb-4">
+                Disinfectant aerosol sprays, single-use protective consumables,
+                nitrile gloves, and face masks for safety compliance.
+              </p>
+              <div
+                class="bg-white p-3 rounded-xl border border-gray-100 text-[11px] text-gray-600 font-bold space-y-1 mb-6"
+              >
+                <div>• Airoseal Refills • Green World B2B</div>
+                <div>• CONCORD Virgin Fibre Tissues</div>
+              </div>
+            </div>
+            <a
+              href="aerosol-disposable-products.html"
+              class="text-xs font-bold text-brand-red flex items-center gap-1"
+              >Explore Range <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </div>
+
+          <!-- Card 4 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-3xl p-8 hover:shadow-xl hover:border-brand-red/50 transition-all flex flex-col justify-between group"
+          >
+            <div>
+              <div
+                class="w-14 h-14 rounded-2xl bg-brand-navy text-white flex items-center justify-center text-2xl font-bold shadow-lg mb-6 group-hover:scale-110 transition-transform"
+              >
+                <i class="fa-solid fa-wind"></i>
+              </div>
+              <h3
+                class="text-xl font-black text-gray-900 group-hover:text-brand-red transition-colors mb-2"
+              >
+                Freshness, Hygiene & Packaging
+              </h3>
+              <p class="text-gray-600 text-xs leading-relaxed mb-4">
+                Advanced air fragrance systems, odor neutralizers, aluminum
+                hygiene products, and tissue wrapping items.
+              </p>
+              <div
+                class="bg-white p-3 rounded-xl border border-gray-100 text-[11px] text-gray-600 font-bold space-y-1 mb-6"
+              >
+                <div>• Automatic Air Care Systems</div>
+                <div>• Hygiene Packaging Wraps</div>
+              </div>
+            </div>
+            <a
+              href="#contact"
+              class="text-xs font-bold text-brand-red flex items-center gap-1"
+              >Explore Range <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </div>
+
+          <!-- Card 5 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-3xl p-8 hover:shadow-xl hover:border-brand-red/50 transition-all flex flex-col justify-between group"
+          >
+            <div>
+              <div
+                class="w-14 h-14 rounded-2xl bg-emerald-600 text-white flex items-center justify-center text-2xl font-bold shadow-lg mb-6 group-hover:scale-110 transition-transform"
+              >
+                <i class="fa-solid fa-hospital-user"></i>
+              </div>
+              <h3
+                class="text-xl font-black text-gray-900 group-hover:text-brand-red transition-colors mb-2"
+              >
+                Clinical & Surgical Disinfection
+              </h3>
+              <p class="text-gray-600 text-xs leading-relaxed mb-4">
+                Healthcare-grade anti-pathogen solutions under **Optus** and
+                **Dr. Nanoxa** brands for OT rooms and clinical environments.
+              </p>
+              <div
+                class="bg-white p-3 rounded-xl border border-gray-100 text-[11px] text-gray-600 font-bold space-y-1 mb-6"
+              >
+                <div>• Dr. Nanoxa Surface Disinfectants</div>
+                <div>• Optus Clinical Antiseptics</div>
+              </div>
+            </div>
+            <a
+              href="#contact"
+              class="text-xs font-bold text-brand-red flex items-center gap-1"
+              >Explore Range <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </div>
+
+          <!-- Card 6 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-3xl p-8 hover:shadow-xl hover:border-brand-red/50 transition-all flex flex-col justify-between group"
+          >
+            <div>
+              <div
+                class="w-14 h-14 rounded-2xl bg-brand-red text-white flex items-center justify-center text-2xl font-bold shadow-lg mb-6 group-hover:scale-110 transition-transform"
+              >
+                <i class="fa-solid fa-broom font-bold"></i>
+              </div>
+              <h3
+                class="text-xl font-black text-gray-900 group-hover:text-brand-red transition-colors mb-2"
+              >
+                Mops, Tools & Equipment
+              </h3>
+              <p class="text-gray-600 text-xs leading-relaxed mb-4">
+                Ergonomic janitorial carts, microfiber cleaning pads, floor
+                scrubbers, and high-durability hardware.
+              </p>
+              <div
+                class="bg-white p-3 rounded-xl border border-gray-100 text-[11px] text-gray-600 font-bold space-y-1 mb-6"
+              >
+                <div>• Mops & Tools Division</div>
+                <div>• Commercial Machinery Division</div>
+              </div>
+            </div>
+            <a
+              href="mops-tools-equipment.html"
+              class="text-xs font-bold text-brand-red flex items-center gap-1"
+              >Explore Range <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SERVICES & SUCCESS LAB SPOTLIGHT SECTION -->
+    <section class="py-16 bg-slate-900 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-5 flex justify-center">
+            <div
+              class="bg-slate-800 border-2 border-slate-700 rounded-3xl p-8 text-center max-w-sm w-full space-y-4"
+            >
+              <div
+                class="w-20 h-20 mx-auto bg-brand-red rounded-full flex flex-col items-center justify-center text-white text-2xl font-black"
+              >
+                <i class="fa-solid fa-chart-line"></i>
+              </div>
+              <h3 class="text-2xl font-black text-white">SUCCESS LAB</h3>
+              <span
+                class="text-[10px] bg-brand-red text-white font-extrabold px-3 py-1 rounded-full uppercase tracking-wider block"
+              >
+                CERTIFICATION | TRAINING | AUDIT
+              </span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-4">
+            <span
+              class="text-brand-red font-extrabold text-xs uppercase tracking-widest bg-red-950 px-3 py-1 rounded-full border border-brand-red/40"
+              >COMPREHENSIVE SERVICES</span
+            >
+            <h2 class="text-3xl font-black">Discover Our Services</h2>
+            <p class="text-gray-300 text-sm leading-relaxed">
+              We offer extensive training programs for housekeeping, laundry,
+              and kitchen staff, thorough audits to ensure compliance with
+              health and safety regulations, and hands-on testing tools.
+            </p>
+            <div
+              class="grid grid-cols-2 gap-2 text-xs text-gray-300 font-semibold pt-2"
+            >
+              <div>• Resources and Support</div>
+              <div>• Reports and Audit</div>
+              <div>• Product Demonstration</div>
+              <div>• Study Material & SOP Videos</div>
+            </div>
+            <div class="pt-2">
+              <a
+                href="services.html"
+                class="inline-flex items-center gap-2 bg-brand-red hover:bg-brand-darkred text-white text-xs font-bold px-6 py-3 rounded-xl shadow-md transition-all"
+              >
+                View Services & Training Framework
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. PRIVATE LABEL EXPERTISE & ADVANTAGE RP SPOTLIGHT -->
+    <section id="privatelabel" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12 space-y-2">
+          <span
+            class="text-brand-red font-extrabold text-xs uppercase tracking-widest bg-red-50 px-3 py-1 rounded-full border border-red-100"
+            >CONTRACT MANUFACTURING</span
+          >
+          <h2 class="text-3xl font-black text-gray-900">
+            PRIVATE LABEL EXPERTISE
+          </h2>
+          <p class="text-gray-500 text-xs sm:text-sm">
+            Excelling in customized formulations catering to client-specific
+            needs across SAARC, USA, Europe, UK, and MEA.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <!-- 6 Pill Cards summary -->
+          <div class="lg:col-span-7 grid sm:grid-cols-2 gap-4">
+            <div
+              class="flex items-center border border-gray-200 rounded-2xl overflow-hidden bg-slate-50 p-3 gap-3"
+            >
+              <div
+                class="w-10 h-10 bg-brand-red text-white flex items-center justify-center shrink-0 rounded-xl font-bold"
+              >
+                <i class="fa-solid fa-ribbon"></i>
+              </div>
+              <span class="font-bold text-gray-900 text-xs"
+                >High-Quality Solutions</span
+              >
+            </div>
+
+            <div
+              class="flex items-center border border-gray-200 rounded-2xl overflow-hidden bg-slate-50 p-3 gap-3"
+            >
+              <div
+                class="w-10 h-10 bg-brand-red text-white flex items-center justify-center shrink-0 rounded-xl font-bold"
+              >
+                <i class="fa-solid fa-face-smile"></i>
+              </div>
+              <span class="font-bold text-gray-900 text-xs"
+                >Innovation & Satisfaction</span
+              >
+            </div>
+
+            <div
+              class="flex items-center border border-gray-200 rounded-2xl overflow-hidden bg-slate-50 p-3 gap-3"
+            >
+              <div
+                class="w-10 h-10 bg-brand-red text-white flex items-center justify-center shrink-0 rounded-xl font-bold"
+              >
+                <i class="fa-solid fa-shield"></i>
+              </div>
+              <span class="font-bold text-gray-900 text-xs"
+                >Trusted Industry Partner</span
+              >
+            </div>
+
+            <div
+              class="flex items-center border border-gray-200 rounded-2xl overflow-hidden bg-slate-50 p-3 gap-3"
+            >
+              <div
+                class="w-10 h-10 bg-brand-red text-white flex items-center justify-center shrink-0 rounded-xl font-bold"
+              >
+                <i class="fa-solid fa-chart-line"></i>
+              </div>
+              <span class="font-bold text-gray-900 text-xs"
+                >Committed Sustainability</span
+              >
+            </div>
+          </div>
+
+          <!-- Advantage RP Box -->
+          <div class="lg:col-span-5">
+            <div
+              class="bg-white border-2 border-brand-red rounded-2xl p-6 shadow-xl space-y-3"
+            >
+              <h3 class="text-xl font-black text-brand-navy">
+                <span class="text-brand-red">ADVANTAGE</span> RP
+              </h3>
+              <ul class="space-y-2 text-xs text-gray-700 font-medium">
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red font-black"></i>
+                  Extensive manufacturing experience across brands
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red font-black"></i>
+                  Sustainable development focus
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red font-black"></i>
+                  Formulation expertise & packaging capabilities
+                </li>
+                <li class="flex items-center gap-2">
+                  <i class="fa-solid fa-check text-brand-red font-black"></i>
+                  Flexibility and scalability
+                </li>
+              </ul>
+              <a
+                href="private-label.html"
+                class="block text-center bg-brand-navy text-white text-xs font-bold py-2.5 rounded-xl uppercase tracking-wider mt-2"
+              >
+                View Private Label Expertise
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. PRESTIGIOUS CUSTOMERS -->
+    <section class="py-16 bg-slate-50 border-t border-b border-gray-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <h2
+            class="text-xl sm:text-2xl font-black text-gray-900 tracking-wider uppercase"
+          >
+            OUR PRESTIGIOUS CUSTOMERS
+          </h2>
+          <div class="w-12 h-1 bg-brand-red mx-auto mt-2 rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-6 items-center">
+          <div
+            class="p-4 bg-white border border-gray-200 rounded-xl flex flex-col items-center justify-center h-24 shadow-sm"
+          >
+            <span class="text-xl font-black text-blue-900 tracking-tight"
+              >INOX</span
+            >
+            <span class="text-[9px] text-gray-400 tracking-widest uppercase"
+              >Live the Movie</span
+            >
+          </div>
+          <div
+            class="p-4 bg-white border border-gray-200 rounded-xl flex flex-col items-center justify-center h-24 shadow-sm"
+          >
+            <span class="text-sm font-extrabold text-slate-800"
+              >L&T Infotech</span
+            >
+          </div>
+          <div
+            class="p-4 bg-white border border-gray-200 rounded-xl flex flex-col items-center justify-center h-24 shadow-sm"
+          >
+            <span class="text-lg font-bold text-emerald-700 italic"
+              >Naturals</span
+            >
+            <span class="text-[9px] text-gray-400">ICE CREAM</span>
+          </div>
+          <div
+            class="p-4 bg-white border border-gray-200 rounded-xl flex flex-col items-center justify-center h-24 shadow-sm"
+          >
+            <span class="text-sm font-bold text-teal-800">Sanjeevani</span>
+            <span class="text-[9px] text-gray-500">Surgical & Hospital</span>
+          </div>
+          <div
+            class="p-4 bg-white border border-gray-200 rounded-xl flex flex-col items-center justify-center h-24 shadow-sm col-span-2 md:col-span-1"
+          >
+            <span class="text-base font-black text-blue-900"
+              >YES <span class="text-red-600">/</span> BANK</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. GET IN TOUCH WITH US CONTACT FORM -->
+    <section id="contact" class="py-20 bg-brand-navy text-white relative">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center mb-10 space-y-2">
+          <span
+            class="text-brand-red font-extrabold text-xs uppercase tracking-widest bg-red-950 px-3 py-1 rounded-full border border-brand-red/30"
+            >CONTACT US</span
+          >
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
+            Get in touch with us
+          </h2>
+          <p class="text-gray-300 text-xs sm:text-sm">
+            Have questions about our professional products? Leave us a message
+            below.
+          </p>
+          <div class="w-16 h-1 bg-brand-red mx-auto mt-3 rounded-full"></div>
+        </div>
+
+        <form
+          class="bg-white text-gray-900 rounded-3xl p-6 sm:p-10 shadow-2xl space-y-6"
+        >
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div>
+              <label
+                class="block text-xs font-bold text-gray-700 uppercase mb-2"
+                >NAME *</label
+              >
+              <input
+                type="text"
+                placeholder="your name"
+                required
+                class="w-full bg-slate-50 border border-gray-300 rounded-xl px-4 py-3 text-xs focus:border-brand-red focus:outline-none"
+              />
+            </div>
+            <div>
+              <label
+                class="block text-xs font-bold text-gray-700 uppercase mb-2"
+                >LOCATION</label
+              >
+              <input
+                type="text"
+                placeholder="City / Country"
+                class="w-full bg-slate-50 border border-gray-300 rounded-xl px-4 py-3 text-xs focus:border-brand-red focus:outline-none"
+              />
+            </div>
+            <div>
+              <label
+                class="block text-xs font-bold text-gray-700 uppercase mb-2"
+                >EMAIL ADDRESS *</label
+              >
+              <input
+                type="email"
+                placeholder="email@email.com"
+                required
+                class="w-full bg-slate-50 border border-gray-300 rounded-xl px-4 py-3 text-xs focus:border-brand-red focus:outline-none"
+              />
+            </div>
+            <div>
+              <label
+                class="block text-xs font-bold text-gray-700 uppercase mb-2"
+                >PHONE *</label
+              >
+              <input
+                type="tel"
+                placeholder="+49 123 56 789"
+                required
+                class="w-full bg-slate-50 border border-gray-300 rounded-xl px-4 py-3 text-xs focus:border-brand-red focus:outline-none"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-gray-700 uppercase mb-2"
+              >REQUIREMENT</label
+            >
+            <textarea
+              rows="4"
+              placeholder="Specify requirements..."
+              class="w-full bg-slate-50 border border-gray-300 rounded-xl px-4 py-3 text-xs focus:border-brand-red focus:outline-none"
+            ></textarea>
+          </div>
+
+          <div class="text-center pt-2">
+            <button
+              type="submit"
+              class="bg-brand-red hover:bg-brand-darkred text-white font-extrabold px-12 py-4 rounded-full shadow-lg transition-all uppercase text-xs tracking-widest"
+            >
+              SUBMIT
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 11. FOOTER -->
+    <footer class="bg-brand-red text-white border-t border-brand-darkred">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div class="space-y-3">
+            <h3
+              class="text-xs font-black uppercase tracking-wider border-b border-white/20 pb-2"
+            >
+              CONTACT US
+            </h3>
+            <p class="text-xs text-red-100">
+              <i class="fa-solid fa-phone mr-2"></i> +91-22-6123 3800
+            </p>
+            <p class="text-xs text-red-100">
+              <i class="fa-solid fa-envelope mr-2"></i> info@rossari.com
+            </p>
+          </div>
+
+          <div class="space-y-3">
+            <h3
+              class="text-xs font-black uppercase tracking-wider border-b border-white/20 pb-2"
+            >
+              OFFICE
+            </h3>
+            <p class="text-xs text-red-100 leading-relaxed">
+              Rossari House, Golden Oak, LBS Marg, Vikhroli (West), Mumbai -
+              400079, Maharashtra, India.
+            </p>
+          </div>
+
+          <div class="space-y-3">
+            <h3
+              class="text-xs font-black uppercase tracking-wider border-b border-white/20 pb-2"
+            >
+              IMPORTANT LINKS
+            </h3>
+            <div class="grid grid-cols-2 gap-1 text-[11px] text-red-100">
+              <a href="#about" class="hover:underline">• About Us</a>
+              <a href="services.html" class="hover:underline">• Services</a>
+              <a href="private-label.html" class="hover:underline"
+                >• Private Label</a
+              >
+              <a href="#contact" class="hover:underline">• Contact Us</a>
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <h3
+              class="text-xs font-black uppercase tracking-wider border-b border-white/20 pb-2"
+            >
+              ROSSARI BIOTECH
+            </h3>
+            <div class="bg-white text-brand-navy p-3 rounded-xl text-center">
+              <span class="text-xl font-black text-brand-red tracking-tight"
+                >ROSSARI</span
+              >
+              <p
+                class="text-[8px] text-gray-500 font-bold uppercase tracking-widest"
+              >
+                MAKING YOU MORE COMPETITIVE
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="bg-brand-darkred text-red-200 text-xs py-3 text-center border-t border-white/10"
+      >
+        Copyrights Under @ Rossari Professional. All Rights Reserved.
+      </div>
+    </footer>
+  </body>
+</html>
