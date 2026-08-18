@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Story | Rossari Professional</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome 6 CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                red: "#C8102E",
+                darkred: "#9B0B21",
+                navy: "#0B1B3D",
+                darknavy: "#060E21",
+              },
+            },
+            fontFamily: {
+              sans: ["Plus Jakarta Sans", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .page-pattern {
+        background-color: #0b1b3d;
+        background-image:
+          radial-gradient(#c8102e 0.75px, transparent 0.75px),
+          radial-gradient(#c8102e 0.75px, #0b1b3d 0.75px);
+        background-size: 28px 28px;
+        background-position:
+          0 0,
+          14px 14px;
+      }
+    </style>
+  </head>
+  <body
+    class="font-sans text-gray-800 bg-slate-50 flex flex-col min-h-screen antialiased selection:bg-brand-red selection:text-white"
+  >
+    <!-- 1. TOP ANNOUNCEMENT BAR -->
+    <div
+      class="bg-brand-darknavy text-gray-300 text-xs py-2.5 px-4 border-b border-slate-800"
+    >
+      <div
+        class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-3"
+      >
+        <div class="flex items-center space-x-6">
+          <a
+            href="tel:+912261233800"
+            class="hover:text-white transition-colors flex items-center gap-2"
+          >
+            <i class="fa-solid fa-phone text-brand-red"></i> +91-22-6123 3800
+          </a>
+          <a
+            href="mailto:info@rossari.com"
+            class="hover:text-white transition-colors flex items-center gap-2 hidden sm:flex"
+          >
+            <i class="fa-solid fa-envelope text-brand-red"></i> info@rossari.com
+          </a>
+        </div>
+        <div class="flex items-center space-x-4 text-xs">
+          <span class="text-gray-400 hidden sm:inline"
+            ><i class="fa-solid fa-location-dot text-brand-red mr-1"></i>
+            Vikhroli (W), Mumbai</span
+          >
+          <span class="text-gray-700">|</span>
+          <div class="flex space-x-3 text-sm">
+            <a href="#" class="hover:text-brand-red transition-colors"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="#" class="hover:text-brand-red transition-colors"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+            <a href="#" class="hover:text-brand-red transition-colors"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. NAVIGATION HEADER WITH MEGA MENU -->
+    <header
+      class="bg-white sticky top-0 z-50 shadow-md border-b border-gray-100"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <!-- Logo -->
+          <a href="index.html" class="flex items-center gap-3 group">
+            <div
+              class="bg-brand-red text-white p-2.5 rounded-xl font-extrabold shadow-md group-hover:bg-brand-darkred transition-colors"
+            >
+              <i class="fa-solid fa-atom text-xl"></i>
+            </div>
+            <div>
+              <span
+                class="text-2xl font-black tracking-tight text-brand-red block leading-none"
+                >ROSSARI</span
+              >
+              <div class="flex items-center gap-1 mt-0.5">
+                <span
+                  class="text-[10px] font-bold tracking-widest text-brand-navy uppercase"
+                  >PROFESSIONAL</span
+                >
+              </div>
+            </div>
+          </a>
+
+          <!-- Navigation Menu -->
+          <nav
+            class="hidden lg:flex items-center space-x-6 text-xs font-bold tracking-wider uppercase text-gray-700"
+          >
+            <a href="index.html" class="hover:text-brand-red transition-colors"
+              >HOME</a
+            >
+
+            <!-- Know Rossari Dropdown (Active) -->
+            <div class="relative group cursor-pointer py-6">
+              <span
+                class="text-brand-red border-b-2 border-brand-red pb-1 flex items-center gap-1"
+              >
+                KNOW ROSSARI
+                <i
+                  class="fa-solid fa-chevron-down text-[9px] text-gray-400 group-hover:rotate-180 transition-transform"
+                ></i>
+              </span>
+              <div
+                class="absolute top-full left-0 w-60 bg-white shadow-xl rounded-xl border border-gray-100 hidden group-hover:block overflow-hidden py-2 z-50"
+              >
+                <a
+                  href="our-story.html"
+                  class="block px-4 py-2 text-xs text-brand-red bg-red-50 font-bold"
+                  >Our Story & Legacy</a
+                >
+                <a
+                  href="#"
+                  class="block px-4 py-2 text-xs text-gray-700 hover:bg-red-50 hover:text-brand-red"
+                  >Green Chemistry & Sustainability</a
+                >
+                <a
+                  href="#"
+                  class="block px-4 py-2 text-xs text-gray-700 hover:bg-red-50 hover:text-brand-red"
+                  >Buzil Rossari Partnership</a
+                >
+              </div>
+            </div>
+
+            <!-- MEGA MENU TRIGGER -->
+            <div class="static group py-6">
+              <a
+                href="#"
+                class="hover:text-brand-red transition-colors flex items-center gap-1"
+              >
+                PRODUCT SEGMENTS
+                <i
+                  class="fa-solid fa-chevron-down text-[9px] text-gray-400 group-hover:rotate-180 transition-transform"
+                ></i>
+              </a>
+
+              <!-- MEGA MENU CONTAINER -->
+              <div
+                class="absolute top-full left-0 w-full bg-white shadow-2xl border-t-2 border-brand-red hidden group-hover:block transition-all duration-300 z-50 p-8"
+              >
+                <div class="max-w-7xl mx-auto grid grid-cols-3 gap-8">
+                  <div class="space-y-4">
+                    <div
+                      class="bg-slate-50 p-4 rounded-xl border border-gray-100"
+                    >
+                      <h4 class="font-black text-brand-navy text-sm mb-2">
+                        <i
+                          class="fa-solid fa-spray-can-sparkles text-brand-red mr-1"
+                        ></i>
+                        Cleaning And Hygiene Solutions
+                      </h4>
+                      <div
+                        class="grid grid-cols-2 gap-1.5 text-[11px] text-gray-600 font-semibold"
+                      >
+                        <a
+                          href="cleaning-and-hygiene-solutions.html"
+                          class="hover:text-brand-red"
+                          >• ROSS Housekeeping</a
+                        >
+                        <a
+                          href="cleaning-and-hygiene-solutions.html"
+                          class="hover:text-brand-red"
+                          >• KICO Kitchen Care</a
+                        >
+                        <a
+                          href="cleaning-and-hygiene-solutions.html"
+                          class="hover:text-brand-red"
+                          >• OSMO Laundry</a
+                        >
+                        <a
+                          href="cleaning-and-hygiene-solutions.html"
+                          class="hover:text-brand-red"
+                          >• DR. NANOXA Infection</a
+                        >
+                      </div>
+                    </div>
+                    <div
+                      class="bg-slate-50 p-4 rounded-xl border border-gray-100"
+                    >
+                      <h4 class="font-black text-brand-navy text-sm mb-2">
+                        <i class="fa-solid fa-broom text-brand-red mr-1"></i>
+                        Mops, Tools & Equipment
+                      </h4>
+                      <div
+                        class="grid grid-cols-2 gap-1.5 text-[11px] text-gray-600 font-semibold"
+                      >
+                        <a
+                          href="mops-tools-equipment.html"
+                          class="hover:text-brand-red"
+                          >• Mop Buckets & Wringers</a
+                        >
+                        <a
+                          href="mops-tools-equipment.html"
+                          class="hover:text-brand-red"
+                          >• Floor Scrubbers</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="space-y-4">
+                    <div
+                      class="bg-slate-50 p-4 rounded-xl border border-gray-100"
+                    >
+                      <h4 class="font-black text-brand-navy text-sm mb-2">
+                        <i class="fa-solid fa-flask text-brand-red mr-1"></i>
+                        Specialty Chemicals
+                      </h4>
+                      <div
+                        class="grid grid-cols-1 gap-1.5 text-[11px] text-gray-600 font-semibold"
+                      >
+                        <a href="#" class="hover:text-brand-red"
+                          >• Performance Chemical Additives</a
+                        >
+                      </div>
+                    </div>
+                    <div
+                      class="bg-slate-50 p-4 rounded-xl border border-gray-100"
+                    >
+                      <h4 class="font-black text-brand-navy text-sm mb-2">
+                        <i class="fa-solid fa-wind text-brand-red mr-1"></i>
+                        Freshness, Hygiene, And Packaging
+                      </h4>
+                      <div
+                        class="grid grid-cols-1 gap-1.5 text-[11px] text-gray-600 font-semibold"
+                      >
+                        <a href="#" class="hover:text-brand-red"
+                          >• Automatic Air Care Systems</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="space-y-4">
+                    <div
+                      class="bg-slate-50 p-4 rounded-xl border border-gray-100"
+                    >
+                      <h4 class="font-black text-brand-navy text-sm mb-2">
+                        <i
+                          class="fa-solid fa-box-tissue text-brand-red mr-1"
+                        ></i>
+                        Aerosol, Disposable Products
+                      </h4>
+                      <div
+                        class="grid grid-cols-1 gap-1.5 text-[11px] text-gray-600 font-semibold"
+                      >
+                        <a
+                          href="aerosol-disposable-products.html"
+                          class="hover:text-brand-red"
+                          >• Airoseal Air Fresheners</a
+                        >
+                        <a
+                          href="aerosol-disposable-products.html"
+                          class="hover:text-brand-red"
+                          >• Green World B2B Tissues</a
+                        >
+                        <a
+                          href="aerosol-disposable-products.html"
+                          class="hover:text-brand-red"
+                          >• CONCORD Retail Tissues</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a
+              href="services.html"
+              class="hover:text-brand-red transition-colors"
+              >SERVICES</a
+            >
+            <a
+              href="private-label.html"
+              class="hover:text-brand-red transition-colors"
+              >PRIVATE LABEL EXPERTISE</a
+            >
+            <a
+              href="careers.html"
+              class="hover:text-brand-red transition-colors"
+              >CAREERS</a
+            >
+            <a
+              href="contact.html"
+              class="hover:text-brand-red transition-colors"
+              >CONTACT US</a
+            >
+          </nav>
+
+          <div class="flex items-center space-x-3">
+            <a
+              href="contact.html"
+              class="hidden sm:inline-flex items-center gap-2 bg-brand-red hover:bg-brand-darkred text-white text-xs font-bold px-5 py-2.5 rounded-full shadow-md transition-all"
+            >
+              <span>Get Quote</span>
+              <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 3. PAGE HERO HEADER -->
+    <section
+      class="page-pattern text-white py-14 sm:py-20 relative overflow-hidden"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-left space-y-4"
+      >
+        <span
+          class="bg-brand-red text-white font-extrabold text-xs px-3.5 py-1 rounded-full uppercase tracking-widest"
+        >
+          KNOW ROSSARI PROFESSIONAL
+        </span>
+        <h1 class="text-4xl sm:text-6xl font-black tracking-tight">
+          Our Story
+        </h1>
+        <p class="text-gray-300 text-sm sm:text-base max-w-2xl font-normal">
+          Pioneering performance, sustainability, and economics in institutional
+          cleaning and hygiene solutions.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. OUR STORY TEXT & MANAGEMENT SECTION (SCREENSHOT 1 CONTENT) -->
+    <section class="py-16 bg-white">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        <!-- Story Body Paragraph -->
+        <div
+          class="bg-slate-50 border border-gray-200 rounded-3xl p-8 sm:p-10 shadow-sm leading-relaxed text-gray-700 text-sm sm:text-base space-y-4"
+        >
+          <p>
+            Buzil Rossari Private Limited is a wholly owned subsidiary of
+            Rossari Biotech Limited. With our new identity as
+            <strong>ROSSARI PROFESSIONAL</strong>, we offer world-class cleaning
+            products, pioneering in performance, sustainability, and economics
+            in a state-of-art manufacturing facility. We offer a fresh appeal
+            and upgraded performance being your partner for clean future.
+            Working with more than distribution partners and serving clients
+            across India, Nepal, Bhutan, Sri Lanka, and the Maldives, Rossari
+            Professional has earned the trust of consumers in a short period of
+            time.
+          </p>
+          <p>
+            Rossari Professional strives to be a powerful and dependable
+            cleaning, hygiene, and laundry service provider throughout SAARC and
+            SE Asia. Rossari Biotech’s superior production, quality assurance,
+            and supply chain skills enable Rossari Professional to provide
+            effective, cost-effective, and effectively developed tailor-made
+            solutions to its customers.
+          </p>
+        </div>
+
+        <!-- Management Section -->
+        <div class="space-y-6">
+          <div class="border-b pb-4">
+            <h2 class="text-2xl font-black text-gray-900">
+              Leadership & Management
+            </h2>
+            <p class="text-xs text-gray-500">
+              Guided by visionaries with decades of specialty chemistry
+              expertise.
+            </p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-6">
+            <!-- Leader 1 -->
+            <div
+              class="bg-slate-50 border border-gray-200 rounded-2xl p-6 flex items-start gap-4 hover:border-brand-red transition-all"
+            >
+              <div
+                class="w-12 h-12 bg-red-100 text-brand-red rounded-xl flex items-center justify-center font-bold text-xl shrink-0"
+              >
+                <i class="fa-solid fa-user-tie"></i>
+              </div>
+              <div>
+                <h3 class="font-extrabold text-gray-900 text-base">
+                  Mr. Sunil Srinivasan Chari
+                </h3>
+                <p class="text-xs text-gray-600 mt-1">
+                  Founder and Managing Director of Rossari Biotech Ltd. and
+                  Director of Rossari Professional.
+                </p>
+              </div>
+            </div>
+
+            <!-- Leader 2 -->
+            <div
+              class="bg-slate-50 border border-gray-200 rounded-2xl p-6 flex items-start gap-4 hover:border-brand-red transition-all"
+            >
+              <div
+                class="w-12 h-12 bg-brand-navy text-white rounded-xl flex items-center justify-center font-bold text-xl shrink-0"
+              >
+                <i class="fa-solid fa-user-check"></i>
+              </div>
+              <div>
+                <h3 class="font-extrabold text-gray-900 text-base">
+                  Mr. Edward Menezes
+                </h3>
+                <p class="text-xs text-gray-600 mt-1">
+                  Founder and Executive Chairman of Rossari Biotech Ltd. and
+                  Director of Rossari Professional.
+                </p>
+              </div>
+            </div>
+
+            <!-- Leader 3 -->
+            <div
+              class="bg-slate-50 border border-gray-200 rounded-2xl p-6 flex items-start gap-4 hover:border-brand-red transition-all"
+            >
+              <div
+                class="w-12 h-12 bg-brand-navy text-white rounded-xl flex items-center justify-center font-bold text-xl shrink-0"
+              >
+                <i class="fa-solid fa-user-gear"></i>
+              </div>
+              <div>
+                <h3 class="font-extrabold text-gray-900 text-base">
+                  Mr. Mikhail Menezes
+                </h3>
+                <p class="text-xs text-gray-600 mt-1">
+                  Head AHN & Textile Business.
+                </p>
+              </div>
+            </div>
+
+            <!-- Leader 4 -->
+            <div
+              class="bg-slate-50 border border-gray-200 rounded-2xl p-6 flex items-start gap-4 hover:border-brand-red transition-all"
+            >
+              <div
+                class="w-12 h-12 bg-red-100 text-brand-red rounded-xl flex items-center justify-center font-bold text-xl shrink-0"
+              >
+                <i class="fa-solid fa-user-gear"></i>
+              </div>
+              <div>
+                <h3 class="font-extrabold text-gray-900 text-base">
+                  Mr. Yash Chari
+                </h3>
+                <p class="text-xs text-gray-600 mt-1">
+                  Head Unitop & Tristar Business.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- OUR BELIEF SECTION -->
+        <div
+          class="text-center py-12 border-t border-b border-gray-200 space-y-3"
+        >
+          <span
+            class="text-gray-400 font-extrabold text-xs uppercase tracking-widest"
+            >OUR BELIEF</span
+          >
+          <h2
+            class="text-3xl sm:text-5xl font-black text-brand-red tracking-tight"
+          >
+            Your Partner For A Clean Future
+          </h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LOCATION AND DISTRIBUTION PARTNERS (SCREENSHOT 2 CONTENT) -->
+    <section class="py-16 bg-slate-50">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="space-y-3">
+          <h2 class="text-2xl sm:text-3xl font-black text-gray-900">
+            Location and Distribution Partners
+          </h2>
+          <div class="w-12 h-1 bg-brand-red rounded-full"></div>
+          <p class="text-xs sm:text-sm text-gray-600 leading-relaxed pt-2">
+            Rossari Professional is headquartered in India, where it coordinates
+            its primary operations, including research and development,
+            manufacturing, and corporate management. The company has established
+            its production facilities equipped with advanced technology to
+            ensure high-quality output and innovation in cleaning and hygiene
+            solutions.
+          </p>
+        </div>
+
+        <!-- Global Map Container -->
+        <div
+          class="bg-white border border-gray-200 rounded-3xl p-4 sm:p-6 shadow-xl relative overflow-hidden text-center"
+        >
+          <div class="bg-sky-100 rounded-2xl p-6 border border-sky-200">
+            <div class="flex items-center justify-center gap-2 mb-4">
+              <i class="fa-solid fa-earth-asia text-sky-700 text-3xl"></i>
+              <span class="text-lg font-black text-slate-800"
+                >Global Operational Footprint</span
+              >
+            </div>
+            <!-- Stylized Map Graphic Placeholder -->
+            <div
+              class="relative w-full h-64 sm:h-80 bg-slate-800 rounded-xl flex items-center justify-center text-white overflow-hidden shadow-inner"
+            >
+              <div
+                class="absolute inset-0 bg-[radial-gradient(#00A8E8_1px,transparent_1px)] [background-size:16px_16px] opacity-40"
+              ></div>
+              <div class="relative z-10 text-center space-y-2 p-4">
+                <span class="text-3xl font-black text-red-400 block"
+                  ><i class="fa-solid fa-location-dot animate-bounce"></i> India
+                  HQ</span
+                >
+                <span class="text-xs text-gray-300 font-semibold block"
+                  >Serving India, Nepal, Bhutan, Sri Lanka, Maldives, SAARC & SE
+                  Asia</span
+                >
+                <div
+                  class="pt-3 flex flex-wrap justify-center gap-2 text-[10px] uppercase font-bold"
+                >
+                  <span
+                    class="bg-white/10 px-3 py-1 rounded-full border border-white/20"
+                    >• SAARC Region</span
+                  >
+                  <span
+                    class="bg-white/10 px-3 py-1 rounded-full border border-white/20"
+                    >• USA & Europe</span
+                  >
+                  <span
+                    class="bg-white/10 px-3 py-1 rounded-full border border-white/20"
+                    >• UK & MEA</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+          To maximize its reach and service efficiency, Rossari Professional
+          collaborates with a robust network of distribution partners both
+          within India and internationally. These partners are carefully
+          selected to align with the company’s values and standards, ensuring
+          that end-users receive the best possible products and services. This
+          extensive and well-coordinated network allows Rossari Professional to
+          maintain a strong market presence, ensuring that their high-quality
+          cleaning and hygiene solutions are readily available to a diverse and
+          growing customer base.
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. INDUSTRIES WE SERVE (SCREENSHOT 3 CONTENT - 10 INDUSTRY CARDS) -->
+    <section class="py-16 bg-white border-t border-gray-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <!-- Section Header with Red Vertical Bar -->
+        <div class="flex items-center gap-4">
+          <div class="w-2 h-10 bg-brand-red rounded-full"></div>
+          <h2 class="text-3xl font-black text-brand-red tracking-tight">
+            Industries we serve
+          </h2>
+        </div>
+
+        <!-- 10 Industry Grid matching Screenshot 3 -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Industry 1 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-2xl p-6 text-center space-y-4 hover:border-brand-red hover:shadow-lg transition-all group flex flex-col justify-between"
+          >
+            <div
+              class="w-14 h-14 bg-red-50 text-brand-red rounded-full mx-auto flex items-center justify-center text-xl group-hover:scale-110 transition-transform"
+            >
+              <i class="fa-solid fa-plane-departure"></i>
+            </div>
+            <h3 class="text-xs font-bold text-gray-900 leading-snug">
+              Airports, Railways, Seaports, Public Facilities
+            </h3>
+          </div>
+
+          <!-- Industry 2 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-2xl p-6 text-center space-y-4 hover:border-brand-red hover:shadow-lg transition-all group flex flex-col justify-between"
+          >
+            <div
+              class="w-14 h-14 bg-red-50 text-brand-red rounded-full mx-auto flex items-center justify-center text-xl group-hover:scale-110 transition-transform"
+            >
+              <i class="fa-solid fa-store"></i>
+            </div>
+            <h3 class="text-xs font-bold text-gray-900 leading-snug">
+              Malls, Multiplexes, Educational Institutes
+            </h3>
+          </div>
+
+          <!-- Industry 3 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-2xl p-6 text-center space-y-4 hover:border-brand-red hover:shadow-lg transition-all group flex flex-col justify-between"
+          >
+            <div
+              class="w-14 h-14 bg-red-50 text-brand-red rounded-full mx-auto flex items-center justify-center text-xl group-hover:scale-110 transition-transform"
+            >
+              <i class="fa-solid fa-utensils"></i>
+            </div>
+            <h3 class="text-xs font-bold text-gray-900 leading-snug">
+              Hotels, Restaurants & Catering facilities
+            </h3>
+          </div>
+
+          <!-- Industry 4 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-2xl p-6 text-center space-y-4 hover:border-brand-red hover:shadow-lg transition-all group flex flex-col justify-between"
+          >
+            <div
+              class="w-14 h-14 bg-red-50 text-brand-red rounded-full mx-auto flex items-center justify-center text-xl group-hover:scale-110 transition-transform"
+            >
+              <i class="fa-solid fa-burger"></i>
+            </div>
+            <h3 class="text-xs font-bold text-gray-900 leading-snug">
+              Full-Service & Quick Service Restaurants
+            </h3>
+          </div>
+
+          <!-- Industry 5 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-2xl p-6 text-center space-y-4 hover:border-brand-red hover:shadow-lg transition-all group flex flex-col justify-between"
+          >
+            <div
+              class="w-14 h-14 bg-red-50 text-brand-red rounded-full mx-auto flex items-center justify-center text-xl group-hover:scale-110 transition-transform"
+            >
+              <i class="fa-solid fa-box-open"></i>
+            </div>
+            <h3 class="text-xs font-bold text-gray-900 leading-snug">
+              Flight Kitchens
+            </h3>
+          </div>
+
+          <!-- Industry 6 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-2xl p-6 text-center space-y-4 hover:border-brand-red hover:shadow-lg transition-all group flex flex-col justify-between"
+          >
+            <div
+              class="w-14 h-14 bg-red-50 text-brand-red rounded-full mx-auto flex items-center justify-center text-xl group-hover:scale-110 transition-transform"
+            >
+              <i class="fa-solid fa-hospital"></i>
+            </div>
+            <h3 class="text-xs font-bold text-gray-900 leading-snug">
+              Health Care, Hospitals, House for Elderly
+            </h3>
+          </div>
+
+          <!-- Industry 7 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-2xl p-6 text-center space-y-4 hover:border-brand-red hover:shadow-lg transition-all group flex flex-col justify-between"
+          >
+            <div
+              class="w-14 h-14 bg-red-50 text-brand-red rounded-full mx-auto flex items-center justify-center text-xl group-hover:scale-110 transition-transform"
+            >
+              <i class="fa-solid fa-shirt"></i>
+            </div>
+            <h3 class="text-xs font-bold text-gray-900 leading-snug">
+              Commercial, Industrial & Retail Laundries
+            </h3>
+          </div>
+
+          <!-- Industry 8 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-2xl p-6 text-center space-y-4 hover:border-brand-red hover:shadow-lg transition-all group flex flex-col justify-between"
+          >
+            <div
+              class="w-14 h-14 bg-red-50 text-brand-red rounded-full mx-auto flex items-center justify-center text-xl group-hover:scale-110 transition-transform"
+            >
+              <i class="fa-solid fa-car font-bold"></i>
+            </div>
+            <h3 class="text-xs font-bold text-gray-900 leading-snug">
+              Automotive, IT Parks, Data Centres
+            </h3>
+          </div>
+
+          <!-- Industry 9 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-2xl p-6 text-center space-y-4 hover:border-brand-red hover:shadow-lg transition-all group flex flex-col justify-between"
+          >
+            <div
+              class="w-14 h-14 bg-red-50 text-brand-red rounded-full mx-auto flex items-center justify-center text-xl group-hover:scale-110 transition-transform"
+            >
+              <i class="fa-solid fa-place-of-worship"></i>
+            </div>
+            <h3 class="text-xs font-bold text-gray-900 leading-snug">
+              Places of Worship
+            </h3>
+          </div>
+
+          <!-- Industry 10 -->
+          <div
+            class="bg-slate-50 border border-gray-200 rounded-2xl p-6 text-center space-y-4 hover:border-brand-red hover:shadow-lg transition-all group flex flex-col justify-between"
+          >
+            <div
+              class="w-14 h-14 bg-red-50 text-brand-red rounded-full mx-auto flex items-center justify-center text-xl group-hover:scale-110 transition-transform"
+            >
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <h3 class="text-xs font-bold text-gray-900 leading-snug">
+              Private Label
+            </h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FOOTER -->
+    <footer class="bg-brand-red text-white border-t border-brand-darkred">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div class="space-y-3">
+            <h3
+              class="text-xs font-black uppercase tracking-wider border-b border-white/20 pb-2"
+            >
+              CONTACT US
+            </h3>
+            <p class="text-xs text-red-100">
+              <i class="fa-solid fa-phone mr-2"></i> +91-22-6123 3800
+            </p>
+            <p class="text-xs text-red-100">
+              <i class="fa-solid fa-envelope mr-2"></i> info@rossari.com
+            </p>
+          </div>
+
+          <div class="space-y-3">
+            <h3
+              class="text-xs font-black uppercase tracking-wider border-b border-white/20 pb-2"
+            >
+              OFFICE
+            </h3>
+            <p class="text-xs text-red-100 leading-relaxed">
+              Rossari House, Golden Oak, LBS Marg, Vikhroli (West), Mumbai -
+              400079, Maharashtra, India.
+            </p>
+          </div>
+
+          <div class="space-y-3">
+            <h3
+              class="text-xs font-black uppercase tracking-wider border-b border-white/20 pb-2"
+            >
+              IMPORTANT LINKS
+            </h3>
+            <div class="grid grid-cols-2 gap-1 text-[11px] text-red-100">
+              <a href="index.html" class="hover:underline">• Home</a>
+              <a href="our-story.html" class="hover:underline">• Our Story</a>
+              <a href="services.html" class="hover:underline">• Services</a>
+              <a href="contact.html" class="hover:underline">• Contact Us</a>
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <h3
+              class="text-xs font-black uppercase tracking-wider border-b border-white/20 pb-2"
+            >
+              ROSSARI BIOTECH
+            </h3>
+            <div class="bg-white text-brand-navy p-3 rounded-xl text-center">
+              <span class="text-xl font-black text-brand-red tracking-tight"
+                >ROSSARI</span
+              >
+              <p
+                class="text-[8px] text-gray-500 font-bold uppercase tracking-widest"
+              >
+                MAKING YOU MORE COMPETITIVE
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="bg-brand-darkred text-red-200 text-xs py-3 text-center border-t border-white/10"
+      >
+        Copyrights Under @ Rossari Professional. All Rights Reserved.
+      </div>
+    </footer>
+  </body>
+</html>
